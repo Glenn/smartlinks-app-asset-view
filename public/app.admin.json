@@ -1,0 +1,96 @@
+{
+  "$schema": "https://smartlinks.app/schemas/app-admin-v1.json",
+  "aiGuide": "ai-guide.md",
+  "setup": {
+    "description": "Nothing has to be set up: every asset gets a page with sensible defaults (status shown only when it shouldn't be used, a report form, who it belongs to). These questions set the page for every type of asset. Per-type choices are made on the settings screens (see ai-guide.md for the saved shape).",
+    "questions": [
+      {
+        "id": "status",
+        "prompt": "When should the page say whether the asset can be used?",
+        "type": "select",
+        "default": "problems",
+        "options": [
+          { "value": "problems", "label": "Only when it shouldn't be used" },
+          { "value": "always", "label": "Always, including \"Ready to use\"" },
+          { "value": "never", "label": "Never" }
+        ]
+      },
+      {
+        "id": "showChecks",
+        "prompt": "Show when it was last checked and when the next check is due (inspections, services)?",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "report",
+        "prompt": "Let anyone who scans it report a problem?",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "id": "ownerContact",
+        "prompt": "A phone number, email or web address people can use to reach you (optional)",
+        "type": "text",
+        "default": ""
+      }
+    ],
+    "configSchema": {
+      "type": "object",
+      "properties": {
+        "defaults": {
+          "type": "object",
+          "properties": {
+            "showPicture": { "type": "boolean" },
+            "showType": { "type": "boolean" },
+            "showSerial": { "type": "boolean" },
+            "status": { "type": "string", "enum": ["always", "problems", "never"] },
+            "showChecks": { "type": "boolean" },
+            "showAbout": { "type": "boolean" },
+            "showManual": { "type": "boolean" },
+            "report": { "type": "boolean" },
+            "askContact": { "type": "boolean" },
+            "reportIntro": { "type": "string", "maxLength": 300 },
+            "owner": { "type": "boolean" },
+            "ownerName": { "type": "string", "maxLength": 120 },
+            "ownerContact": { "type": "string", "maxLength": 200 },
+            "staffLink": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "saveWith": {
+      "method": "SL.appConfiguration.setConfig",
+      "scope": "collection",
+      "admin": true,
+      "note": "The answers go under `defaults`. setConfig replaces the whole saved value: read it first and keep anything else as it is. An empty ownerContact is left out."
+    }
+  },
+  "tunable": {
+    "description": "Choices that can be changed at any time. They live under `defaults` (every asset type) or, in an asset type's own saved value (config on the product), under `display`. The nearest one wins, choice by choice.",
+    "fields": [
+      { "name": "showPicture", "description": "The type's picture at the top, where it has one.", "type": "boolean" },
+      { "name": "showType", "description": "The type's name above the asset's own name.", "type": "boolean" },
+      { "name": "showSerial", "description": "The asset's serial number.", "type": "boolean" },
+      {
+        "name": "status",
+        "description": "When to say whether it can be used.",
+        "type": "select",
+        "options": [
+          { "value": "problems", "label": "Only when it shouldn't be used" },
+          { "value": "always", "label": "Always" },
+          { "value": "never", "label": "Never" }
+        ]
+      },
+      { "name": "showChecks", "description": "When it was last checked and when the next check is due.", "type": "boolean" },
+      { "name": "showAbout", "description": "The type's description: how to use it.", "type": "boolean" },
+      { "name": "showManual", "description": "A button to the type's manual, where it has one.", "type": "boolean" },
+      { "name": "report", "description": "The \"Report a problem\" form (\"I've found it\" on something reported lost).", "type": "boolean" },
+      { "name": "askContact", "description": "The report form also asks, never requires, a name and a way to reply.", "type": "boolean" },
+      { "name": "reportIntro", "description": "A line above the report form. Every type only.", "type": "text" },
+      { "name": "owner", "description": "Who it belongs to, and how to reach them.", "type": "boolean" },
+      { "name": "ownerName", "description": "The name shown; empty means the business's name. Every type only.", "type": "text" },
+      { "name": "ownerContact", "description": "A phone number, email or web address, shown as a link. Every type only.", "type": "text" },
+      { "name": "staffLink", "description": "A small \"Staff: open in Sidekick\" link at the bottom.", "type": "boolean" }
+    ]
+  }
+}

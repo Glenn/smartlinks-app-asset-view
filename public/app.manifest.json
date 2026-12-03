@@ -1,0 +1,89 @@
+{
+  "$schema": "https://smartlinks.app/schemas/app-manifest-v1.json",
+  "meta": {
+    "name": "Asset page",
+    "description": "What someone sees when they scan the tag on an asset (a wheelchair, a bed, a machine, a laptop): what it is, whether it can be used, how to use it and its manual, \"Report a problem\" (or \"I've found it\" on something reported lost), who it belongs to, and a link for staff to Sidekick. The assets themselves are kept in Core Assets; this app only shows them. Settings for every type, and per type.",
+    "version": "0.1.0",
+    "platformRevision": "R5",
+    "moduleFormat": "dual",
+    "sharedDependencies": "v7",
+    "cssBaseline": "v1",
+    "respectsHostTheme": true,
+    "themeTokens": "v1",
+    "appId": "smartlinks-app-asset-view",
+    "globals": {
+      "registry": "__SMARTLINKS__",
+      "containers": "SmartLinksContainers__smartlinksAppAssetView"
+    }
+  },
+  "admin": "app.admin.json",
+  "publicViews": [
+    {
+      "id": "asset",
+      "title": "One asset",
+      "route": "/",
+      "params": {
+        "required": [
+          "collectionId",
+          "productId"
+        ],
+        "optional": [
+          "proofId"
+        ]
+      }
+    }
+  ],
+  "adminViews": [
+    {
+      "id": "settings",
+      "title": "Asset page",
+      "path": "/",
+      "icon": "scan-line",
+      "description": "How an asset's page looks to someone who scans its tag: the settings every type of asset starts from, and the list of types. Opened for one asset type (productId), how that type's page differs.",
+      "params": {
+        "productId": "an asset type's id (a product id), to set how that type's page differs"
+      }
+    },
+    {
+      "id": "type",
+      "title": "One asset type",
+      "path": "/types/{productId}",
+      "icon": "shapes",
+      "group": "record",
+      "within": "settings",
+      "params": {
+        "productId": "the asset type's id (a product id)"
+      },
+      "description": "Where one asset type's page differs from every other type's: anything left 'As every type' follows the general settings."
+    }
+  ],
+  "containers": {
+    "files": {
+      "js": {
+        "umd": "containers.umd.js",
+        "esm": "containers.esm.js"
+      },
+      "css": "containers.css"
+    },
+    "components": [
+      {
+        "name": "PublicContainer",
+        "description": "One asset's page, for an asset type's start screen in Portal: what it is, whether it can be used, how to use it, report a problem, who it belongs to.",
+        "audience": "public",
+        "scope": "product",
+        "props": {
+          "required": [
+            "collectionId",
+            "appId",
+            "productId"
+          ],
+          "optional": [
+            "proofId",
+            "lang",
+            "className"
+          ]
+        }
+      }
+    ]
+  }
+}

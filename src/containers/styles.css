@@ -1,0 +1,12 @@
+/*
+ * Styles for the embedded asset page (the containers bundle), shipped as dist/containers.css and
+ * declared in the manifest (containers.files.css) so the host loads it with the bundle. See
+ * ../embedded.css for how it is kept from touching the host's page.
+ *
+ * It only carries the classes the asset page uses (the @source lines), not the admin screens'.
+ */
+@import "../embedded.css";
+
+@source "../components/asset";
+@source "../pages/AssetPage.tsx";
+@source "../pages/VisitorRoutes.tsx";

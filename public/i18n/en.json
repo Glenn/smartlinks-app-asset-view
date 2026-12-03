@@ -1,0 +1,70 @@
+{
+  "common": {
+    "retry": "Try again",
+    "cancel": "Cancel"
+  },
+  "page": {
+    "loading": "Loading",
+    "scanTitle": "Scan a tag to see what it's on",
+    "scanBody": "This page shows an asset when it's opened from the tag on it.",
+    "notFoundTitle": "We couldn't find this",
+    "notFoundBody": "It may have been removed. If the tag is on something, let whoever it belongs to know.",
+    "failedTitle": "This page didn't load",
+    "failedBody": "Check your connection, then try again."
+  },
+  "asset": {
+    "unnamed": "Asset",
+    "serial": "Serial number {{serial}}",
+    "about": "How to use it",
+    "manual": "Instructions and manual"
+  },
+  "status": {
+    "in_service": "Ready to use",
+    "fault_reported": "A problem has been reported",
+    "under_repair": "Being repaired",
+    "out_of_service": "Out of service",
+    "retired": "No longer in use",
+    "lost": "Reported lost"
+  },
+  "statusMore": {
+    "in_service": "It's working and can be used.",
+    "fault_reported": "Please don't use it until it's been checked.",
+    "under_repair": "Please don't use it until it's back in service.",
+    "out_of_service": "Please don't use it.",
+    "retired": "This has been taken out of use for good.",
+    "lost": "If you've found it, please let them know below."
+  },
+  "checks": {
+    "last": "Last checked {{date}}",
+    "next": "Next check due {{date}}",
+    "overdue": "Next check was due {{date}}"
+  },
+  "report": {
+    "button": "Report a problem",
+    "title": "Report a problem",
+    "what": "What's wrong?",
+    "placeholder": "For example: the brake doesn't hold, or it makes a grinding noise",
+    "foundButton": "I've found it",
+    "foundTitle": "Thank you for finding it",
+    "foundWhat": "Where is it now?",
+    "foundPlaceholder": "For example: at the front desk of Ward 4",
+    "name": "Your name (optional)",
+    "contact": "How can we reach you? (optional)",
+    "contactPlaceholder": "Email or phone",
+    "send": "Send",
+    "sending": "Sending…",
+    "thanks": "Thank you",
+    "passedOn": "We've let {{who}} know.",
+    "previewNotSent": "This is a preview, so nothing was sent.",
+    "tooMany": "Too many reports have been sent just now. Please try again later.",
+    "failed": "That didn't send. Check your connection, then try again."
+  },
+  "owner": {
+    "belongsTo": "This belongs to {{who}}",
+    "them": "the owner",
+    "foundIt": "If you've found it, please let them know."
+  },
+  "staff": {
+    "open": "Staff: open in Sidekick"
+  }
+}
