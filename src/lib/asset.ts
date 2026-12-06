@@ -3,7 +3,8 @@
 // smartlinks-core-assets src/lib/assets.ts and src/lib/statuses.ts). This app only reads them.
 //
 //   asset type  = product   name, description, heroImage, data.manualUrl, data.serviceIntervalMonths
-//   asset       = proof     data.asset = { name, serial, status, statusKind, nextServiceDue, lastServiceAt, … }
+//   asset       = proof     data.asset = { name, serial, status, statusKind, nextServiceDue, lastServiceAt,
+//                                        nextInspectionDue, lastInspectedAt, lastInspectionResult, loanDueBack, … }
 //
 // Everything read here is public: the proof's `data` and the product. Core Assets keeps internal notes in the
 // asset's history (business only), which this app never reads.
@@ -34,6 +35,12 @@ export interface AssetFields {
   statusKind?: string;
   nextServiceDue?: string;
   lastServiceAt?: string;
+  /** Inspections (safety checks), kept apart from services by Core Assets. */
+  nextInspectionDue?: string;
+  lastInspectedAt?: string;
+  lastInspectionResult?: 'pass' | 'advisory' | 'fail';
+  /** While it's lent out: the day it's due back. Who has it is never on the asset. */
+  loanDueBack?: string;
   [key: string]: unknown;
 }
 
@@ -141,5 +148,9 @@ export const overdue = (due: string | undefined): boolean => !!due && /^\d{4}-\d
 export const madeUpAsset = (type: AssetType): Asset => ({
   id: 'example',
   productId: type.id,
-  data: { asset: { name: `${type.name || 'Asset'} 1`, serial: 'SN-0001', status: 'in_service', statusKind: 'in_service', lastServiceAt: '2026-09-01', nextServiceDue: '2027-03-01' } },
+  data: { asset: {
+    name: `${type.name || 'Asset'} 1`, serial: 'SN-0001', status: 'in_service', statusKind: 'in_service',
+    lastInspectedAt: '2026-09-01', lastInspectionResult: 'pass', nextInspectionDue: '2027-03-01',
+    lastServiceAt: '2026-06-01', nextServiceDue: '2027-06-01',
+  } },
 });

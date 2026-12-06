@@ -3,8 +3,10 @@
 // the real page and the preview beside the settings.
 //
 //   the picture (the type's), the type, the name, the serial number
-//   whether it can be used, in plain words (never the business's own status name)
-//   when it was last checked, and when the next check is due
+//   whether it can be used, in plain words (never the business's own status name); a working asset whose
+//   safety inspection is overdue counts as a problem ("check with staff before you use it")
+//   on loan: until when, or that it's late back (never who has it)
+//   when it was last inspected (and how it went) and serviced, and when each is next due
 //   how to use it (the type's description) and its manual
 //   "Report a problem", or "I've found it" when it's been reported lost
 //   who it belongs to, and how to reach them
@@ -12,11 +14,11 @@
 // Each part follows the settings, and a part with nothing in it is never drawn.
 // =============================================================================
 import type { ReactNode } from 'react';
-import { AlertTriangle, BookOpen, CalendarCheck, CheckCircle2, CircleSlash, ExternalLink, MapPinned, Smartphone } from 'lucide-react';
+import { AlertTriangle, BookOpen, CalendarCheck, CheckCircle2, CircleSlash, ExternalLink, Handshake, MapPinned, Smartphone } from 'lucide-react';
 import type { T } from '@/i18n';
 import {
   TONE, assetName, fieldsOf, formatDate, kindOf, manualUrlOf, overdue, picturesOf, usable,
-  type Asset, type AssetType, type StatusKind, type Tone,
+  type Asset, type AssetFields, type AssetType, type StatusKind, type Tone,
 } from '@/lib/asset';
 import { markdownHtml } from '@/lib/markdown';
 import { contactLink, sidekickLink, type Settings } from '@/lib/settings';
@@ -51,16 +53,47 @@ const StatusIcon = ({ kind }: { kind: StatusKind }) => {
   return <AlertTriangle className={cls} aria-hidden />;
 };
 
+/** The inspection and service lines: last done (with how an inspection went) and next due, late ones marked. */
+function checkLines(f: AssetFields | undefined, lang: string, t: T): Array<{ text: string; late?: boolean }> {
+  const out: Array<{ text: string; late?: boolean }> = [];
+  const inspected = formatDate(f?.lastInspectedAt, lang);
+  if (inspected) {
+    const r = f?.lastInspectionResult;
+    const key = r === 'pass' ? 'checks.inspectedPass' : r === 'advisory' ? 'checks.inspectedAdvisory' : r === 'fail' ? 'checks.inspectedFail' : 'checks.inspected';
+    out.push({ text: t(key, { date: inspected }) });
+  }
+  const inspectBy = formatDate(f?.nextInspectionDue, lang);
+  if (inspectBy) {
+    const late = overdue(f?.nextInspectionDue);
+    out.push({ text: t(late ? 'checks.inspectionOverdue' : 'checks.inspectionNext', { date: inspectBy }), late });
+  }
+  const serviced = formatDate(f?.lastServiceAt, lang);
+  if (serviced) out.push({ text: t('checks.serviced', { date: serviced }) });
+  const serviceBy = formatDate(f?.nextServiceDue, lang);
+  if (serviceBy) {
+    const late = overdue(f?.nextServiceDue);
+    out.push({ text: t(late ? 'checks.serviceOverdue' : 'checks.serviceNext', { date: serviceBy }), late });
+  }
+  return out;
+}
+
 export const AssetView = ({ collectionId, type, asset, settings: s, businessName, lang, t, report }: AssetViewProps) => {
   const f = fieldsOf(asset);
   const name = assetName(f, type) ?? t('asset.unnamed');
   const typeName = type.name?.trim();
   const picture = s.showPicture ? picturesOf(type)[0] : undefined;
   const kind = kindOf(f);
-  const showStatus = !!asset && (s.status === 'always' || (s.status === 'problems' && !usable(kind)));
-  const last = s.showChecks ? formatDate(f?.lastServiceAt, lang) : undefined;
-  const next = s.showChecks ? formatDate(f?.nextServiceDue, lang) : undefined;
-  const late = overdue(f?.nextServiceDue);
+  // A working asset past its safety inspection: tell people to ask first. Its own status still rules otherwise.
+  const inspectionLate = !!asset && usable(kind) && overdue(f?.nextInspectionDue);
+  const problem = !usable(kind) || inspectionLate;
+  const showStatus = !!asset && (s.status === 'always' || (s.status === 'problems' && problem));
+  const statusKey = inspectionLate ? 'inspection_overdue' : kind;
+  const tone: Tone = inspectionLate ? 'warn' : TONE[kind];
+  // On loan: shown wherever the status may be; late back speaks up even when the status says nothing.
+  const loanDue = asset && kind !== 'retired' && kind !== 'lost' ? f?.loanDueBack : undefined;
+  const loanLate = overdue(loanDue);
+  const showLoan = !!loanDue && s.status !== 'never';
+  const checks = s.showChecks && asset ? checkLines(f, lang, t) : [];
   const about = s.showAbout && typeof type.description === 'string' && type.description.trim() ? markdownHtml(type.description) : undefined;
   const manual = s.showManual ? manualUrlOf(type) : undefined;
   const owner = s.owner ? (s.ownerName || businessName) : undefined;
@@ -81,21 +114,30 @@ export const AssetView = ({ collectionId, type, asset, settings: s, businessName
       </header>
 
       {showStatus && (
-        <div role="status" className={`flex gap-3 rounded-xl border p-4 ${TONE_STYLE[TONE[kind]]}`}>
-          <StatusIcon kind={kind} />
+        <div role="status" className={`flex gap-3 rounded-xl border p-4 ${TONE_STYLE[tone]}`}>
+          {inspectionLate ? <AlertTriangle className={`mt-0.5 h-5 w-5 shrink-0 ${TONE_ICON.warn}`} aria-hidden /> : <StatusIcon kind={kind} />}
           <div>
-            <p className="font-semibold">{t(`status.${kind}`)}</p>
-            <p className="text-sm opacity-90">{t(`statusMore.${kind}`)}</p>
+            <p className="font-semibold">{t(`status.${statusKey}`)}</p>
+            <p className="text-sm opacity-90">{t(`statusMore.${statusKey}`)}</p>
           </div>
         </div>
       )}
 
-      {(last || next) && (
+      {showLoan && (
+        <div className={`flex gap-3 rounded-xl border p-4 text-sm ${loanLate ? TONE_STYLE.warn : 'border-border bg-card'}`}>
+          <Handshake className={`mt-0.5 h-5 w-5 shrink-0 ${loanLate ? TONE_ICON.warn : 'text-muted-foreground'}`} aria-hidden />
+          <div className="space-y-0.5">
+            <p className={loanLate ? 'font-semibold' : undefined}>{t(loanLate ? 'loan.late' : 'loan.out', { date: formatDate(loanDue, lang) ?? '' })}</p>
+            {loanLate && <p className="opacity-90">{t('loan.lateMore')}</p>}
+          </div>
+        </div>
+      )}
+
+      {checks.length > 0 && (
         <div className="flex gap-3 rounded-xl border border-border bg-card p-4 text-sm">
           <CalendarCheck className="mt-0.5 h-5 w-5 shrink-0 text-muted-foreground" aria-hidden />
           <div className="space-y-0.5">
-            {last && <p>{t('checks.last', { date: last })}</p>}
-            {next && <p className={late ? 'font-semibold text-warning' : undefined}>{late ? t('checks.overdue', { date: next }) : t('checks.next', { date: next })}</p>}
+            {checks.map((c) => <p key={c.text} className={c.late ? 'font-semibold text-warning' : undefined}>{c.text}</p>)}
           </div>
         </div>
       )}

@@ -10,7 +10,7 @@ const TOGGLE_INFO: Record<Toggle, { label: string; hint?: string }> = {
   showSerial: { label: 'Its serial number' },
   showAbout: { label: 'How to use it', hint: "The type's description, as written in Assets." },
   showManual: { label: 'Its manual', hint: "A button to the type's manual or instructions, where Assets has one." },
-  showChecks: { label: 'When it was last checked', hint: 'And when the next check is due. Useful for medical and safety equipment.' },
+  showChecks: { label: 'When it was last inspected and serviced', hint: 'How its last inspection went, and when the next inspection and service are due. Useful for medical and safety equipment.' },
   report: {
     label: 'Report a problem',
     hint: 'Anyone who scans it can say what’s wrong. It goes into its history in Assets, and a working asset is marked “Fault reported”. On something marked lost, this becomes “I’ve found it”.',
@@ -21,9 +21,9 @@ const TOGGLE_INFO: Record<Toggle, { label: string; hint?: string }> = {
 };
 
 const STATUS_OPTIONS: Array<{ value: StatusShown; title: string; description: string }> = [
-  { value: 'problems', title: 'Only when it shouldn’t be used', description: '“A problem has been reported”, “Being repaired”, “Out of service”, “Reported lost”.' },
+  { value: 'problems', title: 'Only when it shouldn’t be used', description: '“A problem has been reported”, “Being repaired”, “Out of service”, “Reported lost”, or its safety inspection is overdue.' },
   { value: 'always', title: 'Always', description: 'Also “Ready to use” when it’s working.' },
-  { value: 'never', title: 'Never', description: 'Nothing about whether it works.' },
+  { value: 'never', title: 'Never', description: 'Nothing about whether it works, or that it’s on loan.' },
 ];
 
 const WORD_INFO: Record<WordsKey, { label: string; hint: string; placeholder?: string }> = {

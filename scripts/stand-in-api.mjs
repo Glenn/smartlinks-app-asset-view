@@ -12,7 +12,8 @@
 // Everything is kept in memory: restart it to get the sample collection back.
 //
 // The sample collection ("demo-care", Hartley Care Equipment) hires out care equipment:
-//   wheelchair  chair-7 working (checked), chair-12 a problem reported, chair-15 working, never checked
+//   wheelchair  chair-7 working (checked), chair-12 a problem reported, chair-15 working, never checked,
+//               chair-20 working but its inspection is overdue, chair-21 on loan, chair-22 on loan and late back
 //   bed         bed-3 being repaired, bed-9 the business's own status "awaiting clean" (out of service)
 //   hoist       hoist-2 reported lost
 //   mattress    a type with no assets yet
@@ -63,6 +64,9 @@ const proofs = new Map([
   ['chair-7', asset('chair-7', 'wheelchair', { name: 'Chair 7', serial: 'WC-2291-07', status: 'in_service', statusKind: 'in_service', lastServiceAt: '2026-10-02', nextServiceDue: '2027-04-02' })],
   ['chair-12', asset('chair-12', 'wheelchair', { name: 'Chair 12', serial: 'WC-2291-12', status: 'fault_reported', statusKind: 'fault_reported', lastServiceAt: '2026-04-10', nextServiceDue: '2026-10-10' })],
   ['chair-15', asset('chair-15', 'wheelchair', { name: 'Chair 15', serial: 'WC-2291-15' })],
+  ['chair-20', asset('chair-20', 'wheelchair', { name: 'Chair 20', serial: 'WC-2291-20', status: 'in_service', statusKind: 'in_service', lastInspectedAt: '2026-05-02', lastInspectionResult: 'advisory', nextInspectionDue: '2026-11-02', lastServiceAt: '2026-05-02', nextServiceDue: '2027-05-02' })],
+  ['chair-21', asset('chair-21', 'wheelchair', { name: 'Chair 21', serial: 'WC-2291-21', status: 'in_service', statusKind: 'in_service', loanDueBack: '2099-01-31', lastInspectedAt: '2026-10-01', lastInspectionResult: 'pass', nextInspectionDue: '2099-04-01' })],
+  ['chair-22', asset('chair-22', 'wheelchair', { name: 'Chair 22', serial: 'WC-2291-22', status: 'in_service', statusKind: 'in_service', loanDueBack: '2026-11-30' })],
   ['bed-3', asset('bed-3', 'bed', { name: 'Bed 3', serial: 'HB-88-003', status: 'under_repair', statusKind: 'under_repair' })],
   ['bed-9', asset('bed-9', 'bed', { name: 'Bed 9', serial: 'HB-88-009', status: 'awaiting_clean', statusKind: 'out_of_service' })],
   ['hoist-2', asset('hoist-2', 'hoist', { name: 'Hoist 2', serial: 'MH-14-002', status: 'lost', statusKind: 'lost' })],

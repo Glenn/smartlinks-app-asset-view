@@ -24,7 +24,8 @@
     "under_repair": "Being repaired",
     "out_of_service": "Out of service",
     "retired": "No longer in use",
-    "lost": "Reported lost"
+    "lost": "Reported lost",
+    "inspection_overdue": "Its safety inspection is overdue"
   },
   "statusMore": {
     "in_service": "It's working and can be used.",
@@ -32,12 +33,19 @@
     "under_repair": "Please don't use it until it's back in service.",
     "out_of_service": "Please don't use it.",
     "retired": "This has been taken out of use for good.",
-    "lost": "If you've found it, please let them know below."
+    "lost": "If you've found it, please let them know below.",
+    "inspection_overdue": "Please check with staff before you use it."
   },
   "checks": {
-    "last": "Last checked {{date}}",
-    "next": "Next check due {{date}}",
-    "overdue": "Next check was due {{date}}"
+    "inspected": "Last inspected {{date}}",
+    "inspectedPass": "Last inspected {{date}}: passed",
+    "inspectedAdvisory": "Last inspected {{date}}: passed, with advice",
+    "inspectedFail": "Last inspected {{date}}: failed",
+    "inspectionNext": "Next inspection due {{date}}",
+    "inspectionOverdue": "Inspection was due {{date}}",
+    "serviced": "Last serviced {{date}}",
+    "serviceNext": "Next service due {{date}}",
+    "serviceOverdue": "Service was due {{date}}"
   },
   "report": {
     "button": "Report a problem",
@@ -66,5 +74,10 @@
   },
   "staff": {
     "open": "Staff: open in Sidekick"
+  },
+  "loan": {
+    "out": "On loan until {{date}}",
+    "late": "This was due back on {{date}}",
+    "lateMore": "Please return it as soon as you can."
   }
 }
