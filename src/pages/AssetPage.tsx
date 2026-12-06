@@ -79,5 +79,5 @@ export const AssetPage = () => {
     />
   ) : undefined;
 
-  return <AssetView type={page.type} asset={asset} settings={page.settings} businessName={page.businessName} lang={lang} t={t} report={report} />;
+  return <AssetView collectionId={collectionId} type={page.type} asset={asset} settings={page.settings} businessName={page.businessName} lang={lang} t={t} report={report} />;
 };

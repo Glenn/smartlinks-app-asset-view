@@ -128,5 +128,14 @@ export function contactLink(raw: string | undefined): { text: string; href?: str
   return { text: s };
 }
 
-/** Where "Staff: open in Sidekick" goes. Sidekick asks staff to sign in and picks the business itself. */
+/** Sidekick, the staff app. */
 export const SIDEKICK_URL = 'https://sidekick.smartlinks.app/';
+
+/**
+ * Where "Staff: open in Sidekick" goes: this asset in Sidekick's Assets home (#/asset, Sidekick asks staff to
+ * sign in first), or Sidekick's home when the page has no one asset (a type's page).
+ */
+export const sidekickLink = (collectionId?: string, productId?: string, proofId?: string): string =>
+  collectionId && productId && proofId
+    ? `${SIDEKICK_URL}#/asset?${new URLSearchParams({ collectionId, productId, proofId }).toString()}`
+    : SIDEKICK_URL;

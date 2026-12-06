@@ -32,7 +32,9 @@ One page, the same on its own (`index.html#/?collectionId=…&productId=…&proo
   nothing else changed. The "who it belongs to" box is highlighted.
 - A retired asset, and a page for a type with no asset named, have no form.
 - **Who it belongs to**: the business's name (or a name of its own) and a phone, email or web address as a link.
-- **Staff: open in Sidekick** (`https://sidekick.smartlinks.app/`), small, at the bottom.
+- **Staff: open in Sidekick**, small, at the bottom: the asset in Sidekick's Assets home
+  (`https://sidekick.smartlinks.app/#/asset?collectionId=…&productId=…&proofId=…`, which signs staff in first), where
+  they can change its status, move it, or add a note. A type's page links to Sidekick's home.
 - Loading, "We couldn't find this" (no such type) and "This page didn't load, try again" states. A tag whose
   asset has gone shows its type's page. A proof that isn't an asset shows the type's page too.
 
@@ -70,7 +72,8 @@ VITE_API_BASE=http://127.0.0.1:5320/api/v1 npx vite --port 8141
 ## Not done
 
 - Core Assets has no picture on an asset type yet, so most pages have none until it does.
-- "Staff: open in Sidekick" opens Sidekick's home, not the asset: Sidekick doesn't take an asset in its address yet.
+- "Staff: open in Sidekick" opens the asset only once Sidekick is published with its `#/asset` address; until then
+  it opens Sidekick's home.
 - Nothing tells the business at once when a report comes in: it shows in the asset's history and status in
   Assets. A notification (email or inbox) is a next step.
 - Portal's guide isn't told what the page shows (the exhibit view does this with `SL.ai.content.provide`).

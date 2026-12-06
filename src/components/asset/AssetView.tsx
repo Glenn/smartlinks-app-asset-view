@@ -19,9 +19,11 @@ import {
   type Asset, type AssetType, type StatusKind, type Tone,
 } from '@/lib/asset';
 import { markdownHtml } from '@/lib/markdown';
-import { SIDEKICK_URL, contactLink, type Settings } from '@/lib/settings';
+import { contactLink, sidekickLink, type Settings } from '@/lib/settings';
 
 interface AssetViewProps {
+  /** The business: for the staff link straight to this asset in Sidekick. */
+  collectionId?: string;
   type: AssetType;
   /** The asset itself. Absent when the tag (or the address) names only its type. */
   asset?: Asset;
@@ -49,7 +51,7 @@ const StatusIcon = ({ kind }: { kind: StatusKind }) => {
   return <AlertTriangle className={cls} aria-hidden />;
 };
 
-export const AssetView = ({ type, asset, settings: s, businessName, lang, t, report }: AssetViewProps) => {
+export const AssetView = ({ collectionId, type, asset, settings: s, businessName, lang, t, report }: AssetViewProps) => {
   const f = fieldsOf(asset);
   const name = assetName(f, type) ?? t('asset.unnamed');
   const typeName = type.name?.trim();
@@ -136,7 +138,7 @@ export const AssetView = ({ type, asset, settings: s, businessName, lang, t, rep
 
       {s.staffLink && (
         <p className="pt-2 text-center text-sm">
-          <a href={SIDEKICK_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-muted-foreground underline-offset-2 hover:text-foreground hover:underline">
+          <a href={sidekickLink(collectionId, type.id, f ? asset?.id : undefined)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-muted-foreground underline-offset-2 hover:text-foreground hover:underline">
             <Smartphone className="h-4 w-4" aria-hidden />
             {t('staff.open')}
           </a>
