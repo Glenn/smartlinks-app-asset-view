@@ -1,0 +1,83 @@
+{
+  "common": {
+    "retry": "Tekrar dene",
+    "cancel": "İptal"
+  },
+  "page": {
+    "loading": "Yükleniyor",
+    "scanTitle": "Neyin üzerinde olduğunu görmek için bir etiket tarayın",
+    "scanBody": "Bu sayfa, üzerindeki etiket tarandığında bir varlığı gösterir.",
+    "notFoundTitle": "Bu bulunamadı",
+    "notFoundBody": "Kaldırılmış olabilir. Etiket bir nesnenin üzerindeyse sahibine haber verin.",
+    "failedTitle": "Bu sayfa yüklenemedi",
+    "failedBody": "Bağlantınızı kontrol edip tekrar deneyin."
+  },
+  "asset": {
+    "unnamed": "Varlık",
+    "serial": "Seri numarası {{serial}}",
+    "about": "Nasıl kullanılır",
+    "manual": "Talimatlar ve kılavuz"
+  },
+  "status": {
+    "in_service": "Kullanıma hazır",
+    "fault_reported": "Bir sorun bildirildi",
+    "under_repair": "Onarımda",
+    "out_of_service": "Hizmet dışı",
+    "retired": "Kullanım dışı",
+    "lost": "Kayıp bildirildi",
+    "inspection_overdue": "Güvenlik denetim süresi geçti"
+  },
+  "statusMore": {
+    "in_service": "Çalışır durumda ve kullanılabilir.",
+    "fault_reported": "Lütfen kontrol edilene kadar kullanmayın.",
+    "under_repair": "Lütfen tekrar hizmete girene kadar kullanmayın.",
+    "out_of_service": "Lütfen kullanmayın.",
+    "retired": "Bu kalıcı olarak kullanım dışı bırakıldı.",
+    "lost": "Bulduysanız lütfen aşağıdan bildirin.",
+    "inspection_overdue": "Lütfen kullanmadan önce personele danışın."
+  },
+  "checks": {
+    "inspected": "Son denetim {{date}}",
+    "inspectedPass": "Son denetim {{date}}: geçti",
+    "inspectedAdvisory": "Son denetim {{date}}: tavsiyeyle geçti",
+    "inspectedFail": "Son denetim {{date}}: başarısız",
+    "inspectionNext": "Bir sonraki denetim {{date}}",
+    "inspectionOverdue": "Denetim tarihi {{date}} idi",
+    "serviced": "Son bakım {{date}}",
+    "serviceNext": "Bir sonraki bakım {{date}}",
+    "serviceOverdue": "Bakım tarihi {{date}} idi"
+  },
+  "report": {
+    "button": "Sorun bildir",
+    "title": "Sorun bildir",
+    "what": "Sorun nedir?",
+    "placeholder": "Örneğin: fren tutmuyor veya sürtünme sesi çıkarıyor",
+    "foundButton": "Bunu buldum",
+    "foundTitle": "Bulduğunuz için teşekkür ederiz",
+    "foundWhat": "Şu an nerede?",
+    "foundPlaceholder": "Örneğin: 4. Servis resepsiyonunda",
+    "name": "Adınız (isteğe bağlı)",
+    "contact": "Size nasıl ulaşabiliriz? (isteğe bağlı)",
+    "contactPlaceholder": "E-posta veya telefon",
+    "send": "Gönder",
+    "sending": "Gönderiliyor…",
+    "thanks": "Teşekkür ederiz",
+    "passedOn": "{{who}} bilgilendirildi.",
+    "previewNotSent": "Bu bir önizlemedir, dolayısıyla hiçbir şey gönderilmedi.",
+    "tooMany": "Şu anda çok fazla bildirim gönderildi. Lütfen daha sonra tekrar deneyin.",
+    "failed": "Gönderilemedi. Bağlantınızı kontrol edip tekrar deneyin."
+  },
+  "owner": {
+    "belongsTo": "Bunun sahibi: {{who}}",
+    "them": "sahibi",
+    "foundIt": "Bulduysanız lütfen kendilerine bildirin."
+  },
+  "staff": {
+    "open": "Personel: Sidekick'te aç"
+  },
+  "loan": {
+    "out": "{{date}} tarihine kadar ödünçte",
+    "late": "Bunun iade tarihi {{date}} idi",
+    "lateMore": "Lütfen en kısa sürede iade edin."
+  }
+}

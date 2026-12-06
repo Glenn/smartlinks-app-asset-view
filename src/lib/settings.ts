@@ -13,7 +13,7 @@
 // =============================================================================
 
 /** This app's id when the host doesn't say (it normally does). */
-export const DEFAULT_APP_ID = 'smartlinks-app-asset-view';
+export const DEFAULT_APP_ID = 'asset-view';
 
 /**
  * When the status is shown:

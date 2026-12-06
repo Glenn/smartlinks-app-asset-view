@@ -1,0 +1,83 @@
+{
+  "common": {
+    "retry": "Försök igen",
+    "cancel": "Avbryt"
+  },
+  "page": {
+    "loading": "Läser in",
+    "scanTitle": "Skanna en tagg för att se vad den sitter på",
+    "scanBody": "Den här sidan visar en inventarie när den öppnas från dess tagg.",
+    "notFoundTitle": "Vi kunde inte hitta detta",
+    "notFoundBody": "Den kan ha tagits bort. Om taggen sitter på något, meddela den som äger det.",
+    "failedTitle": "Sidan kunde inte läsas in",
+    "failedBody": "Kontrollera din anslutning och försök igen."
+  },
+  "asset": {
+    "unnamed": "Inventarie",
+    "serial": "Serienummer {{serial}}",
+    "about": "Hur den används",
+    "manual": "Instruktioner och manual"
+  },
+  "status": {
+    "in_service": "Klar att använda",
+    "fault_reported": "Ett problem har rapporterats",
+    "under_repair": "Under reparation",
+    "out_of_service": "Ur drift",
+    "retired": "Används inte längre",
+    "lost": "Rapporterad försvunnen",
+    "inspection_overdue": "Dess säkerhetsbesiktning är försenad"
+  },
+  "statusMore": {
+    "in_service": "Den fungerar och kan användas.",
+    "fault_reported": "Använd den inte förrän den har kontrollerats.",
+    "under_repair": "Använd den inte förrän den är i drift igen.",
+    "out_of_service": "Använd den inte.",
+    "retired": "Den har tagits ur bruk för gott.",
+    "lost": "Om du har hittat den, meddela dem nedan.",
+    "inspection_overdue": "Kontrollera med personalen innan du använder den."
+  },
+  "checks": {
+    "inspected": "Senast inspekterad {{date}}",
+    "inspectedPass": "Senast inspekterad {{date}}: godkänd",
+    "inspectedAdvisory": "Senast inspekterad {{date}}: godkänd, med anmärkning",
+    "inspectedFail": "Senast inspekterad {{date}}: underkänd",
+    "inspectionNext": "Nästa inspektion senast {{date}}",
+    "inspectionOverdue": "Inspektion skulle ha utförts {{date}}",
+    "serviced": "Senast servad {{date}}",
+    "serviceNext": "Nästa service senast {{date}}",
+    "serviceOverdue": "Service skulle ha utförts {{date}}"
+  },
+  "report": {
+    "button": "Rapportera ett problem",
+    "title": "Rapportera ett problem",
+    "what": "Vad är fel?",
+    "placeholder": "Till exempel: bromsen tar inte, eller så låter den skrapande",
+    "foundButton": "Jag har hittat den",
+    "foundTitle": "Tack för att du hittade den",
+    "foundWhat": "Var är den nu?",
+    "foundPlaceholder": "Till exempel: i receptionen på Avdelning 4",
+    "name": "Ditt namn (valfritt)",
+    "contact": "Hur kan vi nå dig? (valfritt)",
+    "contactPlaceholder": "E-post eller telefonnummer",
+    "send": "Skicka",
+    "sending": "Skickar…",
+    "thanks": "Tack",
+    "passedOn": "Vi har meddelat {{who}}.",
+    "previewNotSent": "Detta är en förhandsvisning, så ingenting skickades.",
+    "tooMany": "För många rapporter har skickats just nu. Försök igen senare.",
+    "failed": "Det kunde inte skickas. Kontrollera din anslutning och försök igen."
+  },
+  "owner": {
+    "belongsTo": "Denna tillhör {{who}}",
+    "them": "ägaren",
+    "foundIt": "Om du har hittat den, vänligen meddela dem."
+  },
+  "staff": {
+    "open": "Personal: öppna i Sidekick"
+  },
+  "loan": {
+    "out": "Utlånad till {{date}}",
+    "late": "Den skulle ha återlämnats {{date}}",
+    "lateMore": "Vänligen återlämna den så snart du kan."
+  }
+}

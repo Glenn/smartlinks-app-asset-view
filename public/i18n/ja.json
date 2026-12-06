@@ -1,0 +1,83 @@
+{
+  "common": {
+    "retry": "もう一度試す",
+    "cancel": "キャンセル"
+  },
+  "page": {
+    "loading": "読み込み中",
+    "scanTitle": "タグをスキャンして対象を確認",
+    "scanBody": "タグをスキャンして開くと、このページに対象のアセット情報が表示されます。",
+    "notFoundTitle": "見つかりませんでした",
+    "notFoundBody": "削除された可能性があります。タグが何かに取り付けられている場合は、所有者にお知らせください。",
+    "failedTitle": "ページを読み込めませんでした",
+    "failedBody": "ネットワーク接続を確認してから、もう一度お試しください。"
+  },
+  "asset": {
+    "unnamed": "アセット",
+    "serial": "シリアル番号 {{serial}}",
+    "about": "使い方",
+    "manual": "取扱説明書・マニュアル"
+  },
+  "status": {
+    "in_service": "利用可能",
+    "fault_reported": "問題が報告されています",
+    "under_repair": "修理中",
+    "out_of_service": "利用停止中",
+    "retired": "運用終了",
+    "lost": "紛失として報告済み",
+    "inspection_overdue": "安全点検の期限が切れています"
+  },
+  "statusMore": {
+    "in_service": "正常に動作しており、使用できます。",
+    "fault_reported": "確認が終わるまで使用しないでください。",
+    "under_repair": "利用が再開されるまで使用しないでください。",
+    "out_of_service": "使用しないでください。",
+    "retired": "これは恒久的に運用を終了しました。",
+    "lost": "発見された場合は、以下よりお知らせください。",
+    "inspection_overdue": "ご使用前にスタッフにご確認ください。"
+  },
+  "checks": {
+    "inspected": "最終点検日 {{date}}",
+    "inspectedPass": "最終点検日 {{date}}: 合格",
+    "inspectedAdvisory": "最終点検日 {{date}}: 合格（アドバイスあり）",
+    "inspectedFail": "最終点検日 {{date}}: 不合格",
+    "inspectionNext": "次回点検予定日 {{date}}",
+    "inspectionOverdue": "点検期限 {{date}}",
+    "serviced": "最終整備日 {{date}}",
+    "serviceNext": "次回整備予定日 {{date}}",
+    "serviceOverdue": "整備期限 {{date}}"
+  },
+  "report": {
+    "button": "問題を報告",
+    "title": "問題を報告",
+    "what": "どのような問題ですか？",
+    "placeholder": "例: ブレーキが効かない、異音がするなど",
+    "foundButton": "発見しました",
+    "foundTitle": "ご連絡ありがとうございます",
+    "foundWhat": "現在の場所",
+    "foundPlaceholder": "例: 4階病棟の正面受付",
+    "name": "お名前（任意）",
+    "contact": "ご連絡先（任意）",
+    "contactPlaceholder": "メールアドレスまたは電話番号",
+    "send": "送信",
+    "sending": "送信中…",
+    "thanks": "ありがとうございます",
+    "passedOn": "{{who}} に通知しました。",
+    "previewNotSent": "プレビューのため、送信されていません。",
+    "tooMany": "短時間に多数の報告が送信されました。後ほどもう一度お試しください。",
+    "failed": "送信できませんでした。接続を確認の上、もう一度お試しください。"
+  },
+  "owner": {
+    "belongsTo": "所有者: {{who}}",
+    "them": "所有者",
+    "foundIt": "発見した場合は、所有者にお知らせください。"
+  },
+  "staff": {
+    "open": "スタッフ用：Sidekickで開く"
+  },
+  "loan": {
+    "out": "{{date}} まで貸出中",
+    "late": "返却期日は {{date}} でした",
+    "lateMore": "できるだけ早くご返却ください。"
+  }
+}

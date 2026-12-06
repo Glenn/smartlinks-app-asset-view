@@ -72,7 +72,7 @@ export const AssetPage = () => {
           } catch {
             /* an SDK without the cache: nothing to drop */
           }
-          void qc.invalidateQueries({ queryKey: ['smartlinks-app-asset-view', 'asset', collectionId, productId, proofId] });
+          void qc.invalidateQueries({ queryKey: ['asset-view', 'asset', collectionId, productId, proofId] });
         }
         return sent;
       }}

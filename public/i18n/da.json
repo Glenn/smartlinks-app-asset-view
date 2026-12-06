@@ -1,0 +1,83 @@
+{
+  "common": {
+    "retry": "Prøv igen",
+    "cancel": "Annuller"
+  },
+  "page": {
+    "loading": "Indlæser",
+    "scanTitle": "Scan et mærke for at se, hvad det sidder på",
+    "scanBody": "Denne side viser et aktiv, når den åbnes fra mærket på det.",
+    "notFoundTitle": "Vi kunne ikke finde dette",
+    "notFoundBody": "Den er muligvis blevet fjernet. Hvis mærket sidder på noget, bedes du give ejeren besked.",
+    "failedTitle": "Siden blev ikke indlæst",
+    "failedBody": "Kontroller din forbindelse, og prøv igen."
+  },
+  "asset": {
+    "unnamed": "Aktiv",
+    "serial": "Serienummer {{serial}}",
+    "about": "Sådan bruges den",
+    "manual": "Instruktioner og manual"
+  },
+  "status": {
+    "in_service": "Klar til brug",
+    "fault_reported": "Der er rapporteret et problem",
+    "under_repair": "Under reparation",
+    "out_of_service": "Ude af drift",
+    "retired": "Ikke længere i brug",
+    "lost": "Meldt bortkommet",
+    "inspection_overdue": "Sikkerhedseftersynet er overskredet"
+  },
+  "statusMore": {
+    "in_service": "Den fungerer og kan bruges.",
+    "fault_reported": "Brug den venligst ikke, før den er blevet kontrolleret.",
+    "under_repair": "Brug den venligst ikke, før den er i drift igen.",
+    "out_of_service": "Brug den venligst ikke.",
+    "retired": "Denne er taget permanent ud af brug.",
+    "lost": "Hvis du har fundet den, så giv dem venligst besked nedenfor.",
+    "inspection_overdue": "Spørg venligst personalet, før du bruger den."
+  },
+  "checks": {
+    "inspected": "Sidst inspiceret {{date}}",
+    "inspectedPass": "Sidst inspiceret {{date}}: godkendt",
+    "inspectedAdvisory": "Sidst inspiceret {{date}}: godkendt med bemærkninger",
+    "inspectedFail": "Sidst inspiceret {{date}}: ikke godkendt",
+    "inspectionNext": "Næste inspektion {{date}}",
+    "inspectionOverdue": "Inspektion skulle være udført {{date}}",
+    "serviced": "Sidst serviceret {{date}}",
+    "serviceNext": "Næste service {{date}}",
+    "serviceOverdue": "Service skulle være udført {{date}}"
+  },
+  "report": {
+    "button": "Rapporter et problem",
+    "title": "Rapporter et problem",
+    "what": "Hvad er der galt?",
+    "placeholder": "For eksempel: bremsen virker ikke, eller den laver en skærende lyd",
+    "foundButton": "Jeg har fundet den",
+    "foundTitle": "Tak fordi du fandt den",
+    "foundWhat": "Hvor er den nu?",
+    "foundPlaceholder": "For eksempel: i skranken på Afdeling 4",
+    "name": "Dit navn (valgfrit)",
+    "contact": "Hvordan kan vi kontakte dig? (valgfrit)",
+    "contactPlaceholder": "E-mail eller telefon",
+    "send": "Send",
+    "sending": "Sender…",
+    "thanks": "Tak",
+    "passedOn": "Vi har givet {{who}} besked.",
+    "previewNotSent": "Dette er en forhåndsvisning, så intet blev sendt.",
+    "tooMany": "Der er sendt for mange rapporter lige nu. Prøv venligst igen senere.",
+    "failed": "Det blev ikke sendt. Kontroller din forbindelse, og prøv igen."
+  },
+  "owner": {
+    "belongsTo": "Denne tilhører {{who}}",
+    "them": "ejeren",
+    "foundIt": "Hvis du har fundet den, bedes du give dem besked."
+  },
+  "staff": {
+    "open": "Personale: Åbn i Sidekick"
+  },
+  "loan": {
+    "out": "Udlånt indtil {{date}}",
+    "late": "Skulle være afleveret {{date}}",
+    "lateMore": "Returner den venligst så hurtigt som muligt."
+  }
+}

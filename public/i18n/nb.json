@@ -1,0 +1,83 @@
+{
+  "common": {
+    "retry": "Prøv igjen",
+    "cancel": "Avbryt"
+  },
+  "page": {
+    "loading": "Laster inn",
+    "scanTitle": "Skann en brikke for å se hva den sitter på",
+    "scanBody": "Denne siden viser en eiendel når den åpnes fra brikken på den.",
+    "notFoundTitle": "Vi fant ikke dette",
+    "notFoundBody": "Den kan ha blitt fjernet. Hvis brikken sitter på noe, gi beskjed til den som eier det.",
+    "failedTitle": "Siden ble ikke lastet inn",
+    "failedBody": "Sjekk tilkoblingen din og prøv igjen."
+  },
+  "asset": {
+    "unnamed": "Eiendel",
+    "serial": "Serienummer {{serial}}",
+    "about": "Slik bruker du den",
+    "manual": "Instruksjoner og manual"
+  },
+  "status": {
+    "in_service": "Klar til bruk",
+    "fault_reported": "Et problem er rapportert",
+    "under_repair": "Under reparasjon",
+    "out_of_service": "Ute av drift",
+    "retired": "Ikke lenger i bruk",
+    "lost": "Meldt tapt",
+    "inspection_overdue": "Sikkerhetskontrollen er forfalt"
+  },
+  "statusMore": {
+    "in_service": "Den fungerer og kan brukes.",
+    "fault_reported": "Ikke bruk den før den har blitt kontrollert.",
+    "under_repair": "Ikke bruk den før den er i drift igjen.",
+    "out_of_service": "Ikke bruk den.",
+    "retired": "Denne har blitt tatt ut av bruk for godt.",
+    "lost": "Hvis du har funnet den, gi beskjed nedenfor.",
+    "inspection_overdue": "Sjekk med de ansatte før du bruker den."
+  },
+  "checks": {
+    "inspected": "Sist inspisert {{date}}",
+    "inspectedPass": "Sist inspisert {{date}}: godkjent",
+    "inspectedAdvisory": "Sist inspisert {{date}}: godkjent, med merknad",
+    "inspectedFail": "Sist inspisert {{date}}: ikke godkjent",
+    "inspectionNext": "Frist for neste inspeksjon {{date}}",
+    "inspectionOverdue": "Inspeksjonsfrist var {{date}}",
+    "serviced": "Sist på service {{date}}",
+    "serviceNext": "Frist for neste service {{date}}",
+    "serviceOverdue": "Servicefrist var {{date}}"
+  },
+  "report": {
+    "button": "Rapporter et problem",
+    "title": "Rapporter et problem",
+    "what": "Hva er galt?",
+    "placeholder": "For eksempel: bremsen holder ikke, eller den lager en skrapende lyd",
+    "foundButton": "Jeg har funnet den",
+    "foundTitle": "Takk for at du fant den",
+    "foundWhat": "Hvor er den nå?",
+    "foundPlaceholder": "For eksempel: i skranken på avdeling 4",
+    "name": "Navnet ditt (valgfritt)",
+    "contact": "Hvordan kan vi nå deg? (valgfritt)",
+    "contactPlaceholder": "E-post eller telefon",
+    "send": "Send",
+    "sending": "Sender…",
+    "thanks": "Takk",
+    "passedOn": "Vi har gitt beskjed til {{who}}.",
+    "previewNotSent": "Dette er en forhåndsvisning, så ingenting ble sendt.",
+    "tooMany": "For mange rapporter har blitt sendt akkurat nå. Prøv igjen senere.",
+    "failed": "Det ble ikke sendt. Sjekk tilkoblingen din og prøv igjen."
+  },
+  "owner": {
+    "belongsTo": "Denne tilhører {{who}}",
+    "them": "eieren",
+    "foundIt": "Hvis du har funnet den, vennligst gi beskjed til dem."
+  },
+  "staff": {
+    "open": "Ansatte: åpne i Sidekick"
+  },
+  "loan": {
+    "out": "Utlånt til {{date}}",
+    "late": "Denne skulle leveres tilbake {{date}}",
+    "lateMore": "Vennligst lever den tilbake så snart du kan."
+  }
+}

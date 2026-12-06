@@ -1,0 +1,83 @@
+{
+  "common": {
+    "retry": "다시 시도",
+    "cancel": "취소"
+  },
+  "page": {
+    "loading": "로딩 중",
+    "scanTitle": "태그를 스캔하여 자산 정보를 확인하세요",
+    "scanBody": "태그를 스캔하면 해당 자산 정보가 이 페이지에 표시됩니다.",
+    "notFoundTitle": "찾을 수 없습니다",
+    "notFoundBody": "삭제되었을 수 있습니다. 태그가 부착되어 있다면 소유자에게 알려주세요.",
+    "failedTitle": "페이지를 불러오지 못했습니다",
+    "failedBody": "인터넷 연결을 확인한 후 다시 시도해 주세요."
+  },
+  "asset": {
+    "unnamed": "자산",
+    "serial": "일련번호 {{serial}}",
+    "about": "사용 방법",
+    "manual": "사용 지침 및 매뉴얼"
+  },
+  "status": {
+    "in_service": "사용 가능",
+    "fault_reported": "문제 신고됨",
+    "under_repair": "수리 중",
+    "out_of_service": "사용 중단",
+    "retired": "더 이상 사용 안 함",
+    "lost": "분실 신고됨",
+    "inspection_overdue": "안전 점검 기한 초과"
+  },
+  "statusMore": {
+    "in_service": "정상 작동 중이며 사용할 수 있습니다.",
+    "fault_reported": "점검을 마칠 때까지 사용하지 마세요.",
+    "under_repair": "다시 사용 가능해질 때까지 사용하지 마세요.",
+    "out_of_service": "사용하지 마세요.",
+    "retired": "영구적으로 사용 중단되었습니다.",
+    "lost": "찾으셨다면 아래에서 알려주세요.",
+    "inspection_overdue": "사용하기 전에 직원에게 확인해 주세요."
+  },
+  "checks": {
+    "inspected": "최종 점검일 {{date}}",
+    "inspectedPass": "최종 점검일 {{date}}: 합격",
+    "inspectedAdvisory": "최종 점검일 {{date}}: 합격(권고사항 있음)",
+    "inspectedFail": "최종 점검일 {{date}}: 불합격",
+    "inspectionNext": "다음 점검 예정일 {{date}}",
+    "inspectionOverdue": "점검 예정일이 {{date}}였습니다",
+    "serviced": "최종 정비일 {{date}}",
+    "serviceNext": "다음 정비 예정일 {{date}}",
+    "serviceOverdue": "정비 예정일이 {{date}}였습니다"
+  },
+  "report": {
+    "button": "문제 신고",
+    "title": "문제 신고",
+    "what": "무슨 문제가 있나요?",
+    "placeholder": "예: 브레이크가 작동하지 않거나 긁히는 소리가 남",
+    "foundButton": "찾았습니다",
+    "foundTitle": "자산을 찾아주셔서 감사합니다",
+    "foundWhat": "현재 위치가 어디인가요?",
+    "foundPlaceholder": "예: 4병동 안내 데스크",
+    "name": "이름 (선택 사항)",
+    "contact": "연락처 (선택 사항)",
+    "contactPlaceholder": "이메일 또는 전화번호",
+    "send": "보내기",
+    "sending": "보내는 중…",
+    "thanks": "감사합니다",
+    "passedOn": "{{who}}에게 알렸습니다.",
+    "previewNotSent": "미리보기 모드이므로 전송되지 않았습니다.",
+    "tooMany": "방금 너무 많은 신고가 전송되었습니다. 나중에 다시 시도해 주세요.",
+    "failed": "전송되지 않았습니다. 인터넷 연결을 확인한 후 다시 시도해 주세요."
+  },
+  "owner": {
+    "belongsTo": "이 자산은 {{who}} 소유입니다",
+    "them": "소유자",
+    "foundIt": "발견하셨다면 소유자에게 알려주세요."
+  },
+  "staff": {
+    "open": "직원용: Sidekick에서 열기"
+  },
+  "loan": {
+    "out": "{{date}}까지 대여 중",
+    "late": "반납 예정일은 {{date}}였습니다",
+    "lateMore": "가능한 한 빨리 반납해 주세요."
+  }
+}

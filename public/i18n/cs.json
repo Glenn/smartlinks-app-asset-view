@@ -1,0 +1,83 @@
+{
+  "common": {
+    "retry": "Zkuste to znovu",
+    "cancel": "Zrušit"
+  },
+  "page": {
+    "loading": "Načítání",
+    "scanTitle": "Naskenujte štítek a zobrazte podrobnosti o předmětu",
+    "scanBody": "Tato stránka zobrazuje předmět po naskenování jeho štítku.",
+    "notFoundTitle": "Položku se nepodařilo najít",
+    "notFoundBody": "Předmět byl možná odstraněn. Pokud je štítek na nějaké položce, dejte vědět jejímu vlastníkovi.",
+    "failedTitle": "Stránku se nepodařilo načíst",
+    "failedBody": "Zkontrolujte připojení a zkuste to znovu."
+  },
+  "asset": {
+    "unnamed": "Předmět",
+    "serial": "Sériové číslo {{serial}}",
+    "about": "Jak předmět používat",
+    "manual": "Návod a manuál"
+  },
+  "status": {
+    "in_service": "Připraveno k použití",
+    "fault_reported": "Byl nahlášen problém",
+    "under_repair": "V opravě",
+    "out_of_service": "Mimo provoz",
+    "retired": "Již se nepoužívá",
+    "lost": "Nahlášeno jako ztracené",
+    "inspection_overdue": "Vypršela platnost bezpečnostní kontroly"
+  },
+  "statusMore": {
+    "in_service": "Je funkční a lze jej používat.",
+    "fault_reported": "Prosím, nepoužívejte jej, dokud nebude zkontrolováno.",
+    "under_repair": "Prosím, nepoužívejte jej, dokud nebude opět v provozu.",
+    "out_of_service": "Prosím, nepoužívejte jej.",
+    "retired": "Toto zařízení bylo trvale vyřazeno z provozu.",
+    "lost": "Pokud jste jej našli, dejte nám vědět níže.",
+    "inspection_overdue": "Před použitím se prosím obraťte na personál."
+  },
+  "checks": {
+    "inspected": "Poslední kontrola {{date}}",
+    "inspectedPass": "Poslední kontrola {{date}}: vyhovuje",
+    "inspectedAdvisory": "Poslední kontrola {{date}}: vyhovuje s doporučením",
+    "inspectedFail": "Poslední kontrola {{date}}: nevyhovuje",
+    "inspectionNext": "Příští kontrola: {{date}}",
+    "inspectionOverdue": "Termín kontroly vypršel {{date}}",
+    "serviced": "Poslední servis {{date}}",
+    "serviceNext": "Příští servis: {{date}}",
+    "serviceOverdue": "Termín servisu vypršel {{date}}"
+  },
+  "report": {
+    "button": "Nahlásit problém",
+    "title": "Nahlásit problém",
+    "what": "Co je v nepořádku?",
+    "placeholder": "Například: brzda nedrží nebo vydává skřípavý zvuk",
+    "foundButton": "Našel/našla jsem to",
+    "foundTitle": "Děkujeme za nahlášení nálezu",
+    "foundWhat": "Kde se předmět nachází?",
+    "foundPlaceholder": "Například: na recepci oddělení 4",
+    "name": "Vaše jméno (volitelné)",
+    "contact": "Jak vás můžeme kontaktovat? (volitelné)",
+    "contactPlaceholder": "E-mail nebo telefon",
+    "send": "Odeslat",
+    "sending": "Odesílá se…",
+    "thanks": "Děkujeme",
+    "passedOn": "Dali jsme vědět {{who}}.",
+    "previewNotSent": "Toto je náhled, nic nebylo odesláno.",
+    "tooMany": "Právě bylo odesláno příliš mnoho hlášení. Zkuste to prosím znovu později.",
+    "failed": "Odeslání se nezdařilo. Zkontrolujte připojení a zkuste to znovu."
+  },
+  "owner": {
+    "belongsTo": "Vlastník: {{who}}",
+    "them": "vlastníkovi",
+    "foundIt": "Pokud jste jej našli, dejte jim prosím vědět."
+  },
+  "staff": {
+    "open": "Personál: Otevřít v aplikaci Sidekick"
+  },
+  "loan": {
+    "out": "Vypůjčeno do {{date}}",
+    "late": "Termín vrácení vypršel {{date}}",
+    "lateMore": "Vraťte jej prosím co nejdříve."
+  }
+}

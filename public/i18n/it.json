@@ -1,0 +1,83 @@
+{
+  "common": {
+    "retry": "Riprova",
+    "cancel": "Annulla"
+  },
+  "page": {
+    "loading": "Caricamento in corso",
+    "scanTitle": "Scansiona un'etichetta per vedere a cosa è applicata",
+    "scanBody": "Questa pagina mostra un bene quando viene aperta scansionando l'etichetta.",
+    "notFoundTitle": "Impossibile trovare questo elemento",
+    "notFoundBody": "Potrebbe essere stato rimosso. Se l'etichetta è applicata a qualcosa, avvisa il relativo proprietario.",
+    "failedTitle": "Impossibile caricare questa pagina",
+    "failedBody": "Verifica la tua connessione, quindi riprova."
+  },
+  "asset": {
+    "unnamed": "Bene",
+    "serial": "Numero di serie {{serial}}",
+    "about": "Come si usa",
+    "manual": "Istruzioni e manuale"
+  },
+  "status": {
+    "in_service": "Pronto all'uso",
+    "fault_reported": "È stato segnalato un problema",
+    "under_repair": "In riparazione",
+    "out_of_service": "Fuori servizio",
+    "retired": "Non più in uso",
+    "lost": "Segnalato come smarrito",
+    "inspection_overdue": "L'ispezione di sicurezza è scaduta"
+  },
+  "statusMore": {
+    "in_service": "È funzionante e può essere utilizzato.",
+    "fault_reported": "Non utilizzarlo finché non sarà stato controllato.",
+    "under_repair": "Non utilizzarlo finché non tornerà in servizio.",
+    "out_of_service": "Non utilizzarlo.",
+    "retired": "Questo elemento è stato dismesso definitivamente.",
+    "lost": "Se l'hai trovato, segnalalo qui sotto.",
+    "inspection_overdue": "Verifica con il personale prima di usarlo."
+  },
+  "checks": {
+    "inspected": "Ultima ispezione il {{date}}",
+    "inspectedPass": "Ultima ispezione il {{date}}: superata",
+    "inspectedAdvisory": "Ultima ispezione il {{date}}: superata, con raccomandazioni",
+    "inspectedFail": "Ultima ispezione il {{date}}: non superata",
+    "inspectionNext": "Prossima ispezione il {{date}}",
+    "inspectionOverdue": "Ispezione scaduta il {{date}}",
+    "serviced": "Ultima manutenzione il {{date}}",
+    "serviceNext": "Prossima manutenzione il {{date}}",
+    "serviceOverdue": "Manutenzione scaduta il {{date}}"
+  },
+  "report": {
+    "button": "Segnala un problema",
+    "title": "Segnala un problema",
+    "what": "Qual è il problema?",
+    "placeholder": "Ad esempio: il freno non tiene o fa un rumore stridente",
+    "foundButton": "L'ho trovato",
+    "foundTitle": "Grazie per averlo trovato",
+    "foundWhat": "Dove si trova ora?",
+    "foundPlaceholder": "Ad esempio: alla reception del Reparto 4",
+    "name": "Il tuo nome (opzionale)",
+    "contact": "Come possiamo contattarti? (opzionale)",
+    "contactPlaceholder": "Email o telefono",
+    "send": "Invia",
+    "sending": "Invio in corso…",
+    "thanks": "Grazie",
+    "passedOn": "Abbiamo informato {{who}}.",
+    "previewNotSent": "Questa è un'anteprima, quindi non è stato inviato nulla.",
+    "tooMany": "Sono state inviate troppe segnalazioni in questo momento. Riprova più tardi.",
+    "failed": "Invio non riuscito. Verifica la tua connessione, quindi riprova."
+  },
+  "owner": {
+    "belongsTo": "Appartiene a {{who}}",
+    "them": "il proprietario",
+    "foundIt": "Se l'hai trovato, ti preghiamo di avvisarlo."
+  },
+  "staff": {
+    "open": "Staff: apri in Sidekick"
+  },
+  "loan": {
+    "out": "In prestito fino al {{date}}",
+    "late": "La restituzione era prevista per il {{date}}",
+    "lateMore": "Si prega di restituirlo al più presto."
+  }
+}

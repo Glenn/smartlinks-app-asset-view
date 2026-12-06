@@ -1,0 +1,83 @@
+{
+  "common": {
+    "retry": "重試",
+    "cancel": "取消"
+  },
+  "page": {
+    "loading": "載入中",
+    "scanTitle": "掃描標籤即可查看其對應的資產",
+    "scanBody": "從資產上的標籤開啟時，此頁面會顯示該資產的資訊。",
+    "notFoundTitle": "找不到此項目",
+    "notFoundBody": "此項目可能已被移除。如果標籤貼在物品上，請通知該物品的所有人。",
+    "failedTitle": "無法載入此頁面",
+    "failedBody": "請檢查網路連線，然後重試。"
+  },
+  "asset": {
+    "unnamed": "資產",
+    "serial": "序號 {{serial}}",
+    "about": "如何使用",
+    "manual": "使用說明與手冊"
+  },
+  "status": {
+    "in_service": "可以使用",
+    "fault_reported": "已回報問題",
+    "under_repair": "維修中",
+    "out_of_service": "暫停使用",
+    "retired": "不再使用",
+    "lost": "已回報遺失",
+    "inspection_overdue": "安全檢查已逾期"
+  },
+  "statusMore": {
+    "in_service": "運作正常，可以使用。",
+    "fault_reported": "檢查完成前請勿使用。",
+    "under_repair": "恢復使用前請勿使用。",
+    "out_of_service": "請勿使用。",
+    "retired": "此物品已永久停止使用。",
+    "lost": "如果您找到此物品，請在下方告知他們。",
+    "inspection_overdue": "使用前請向工作人員確認。"
+  },
+  "checks": {
+    "inspected": "上次檢查：{{date}}",
+    "inspectedPass": "上次檢查 {{date}}：通過",
+    "inspectedAdvisory": "上次檢查 {{date}}：通過（附建議）",
+    "inspectedFail": "上次檢查 {{date}}：未通過",
+    "inspectionNext": "下次檢查到期日：{{date}}",
+    "inspectionOverdue": "檢查到期日為 {{date}}",
+    "serviced": "上次保養：{{date}}",
+    "serviceNext": "下次保養到期日：{{date}}",
+    "serviceOverdue": "保養到期日為 {{date}}"
+  },
+  "report": {
+    "button": "回報問題",
+    "title": "回報問題",
+    "what": "發生什麼問題？",
+    "placeholder": "例如：煞車無法煞停，或發出摩擦異音",
+    "foundButton": "我找到了",
+    "foundTitle": "感謝您協助找回",
+    "foundWhat": "目前位置在哪裡？",
+    "foundPlaceholder": "例如：4 號病房服務台",
+    "name": "您的姓名（選填）",
+    "contact": "如何聯絡您？（選填）",
+    "contactPlaceholder": "電子郵件或電話",
+    "send": "送出",
+    "sending": "送出中…",
+    "thanks": "感謝您",
+    "passedOn": "我們已通知 {{who}}。",
+    "previewNotSent": "此為預覽畫面，未傳送任何內容。",
+    "tooMany": "剛才傳送的回報過多。請稍後再試。",
+    "failed": "傳送失敗。請檢查網路連線，然後重試。"
+  },
+  "owner": {
+    "belongsTo": "此物品屬於 {{who}}",
+    "them": "所有人",
+    "foundIt": "如果您找到了此物品，請通知對方。"
+  },
+  "staff": {
+    "open": "工作人員：在 Sidekick 中開啟"
+  },
+  "loan": {
+    "out": "出借至 {{date}}",
+    "late": "此物品應於 {{date}} 歸還",
+    "lateMore": "請儘快歸還。"
+  }
+}

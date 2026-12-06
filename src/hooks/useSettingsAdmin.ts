@@ -9,7 +9,7 @@ import { isAsset, type Asset, type AssetType } from '@/lib/asset';
 import type { CollectionConfig, TypeConfig } from '@/lib/settings';
 import { isNotFound } from '@/hooks/useAssetPage';
 
-const KEY = 'smartlinks-app-asset-view';
+const KEY = 'asset-view';
 
 /** The SDK keeps what it reads for a while. A screen that edits reads what is saved now. */
 const forget = (pathPart: string) => {

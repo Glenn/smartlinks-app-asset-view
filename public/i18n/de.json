@@ -1,0 +1,83 @@
+{
+  "common": {
+    "retry": "Erneut versuchen",
+    "cancel": "Abbrechen"
+  },
+  "page": {
+    "loading": "Wird geladen",
+    "scanTitle": "Scannen Sie einen Tag, um zu sehen, woran er angebracht ist",
+    "scanBody": "Diese Seite zeigt ein Asset an, wenn sie über den Tag darauf geöffnet wird.",
+    "notFoundTitle": "Dies konnte nicht gefunden werden",
+    "notFoundBody": "Es wurde möglicherweise entfernt. Wenn der Tag an etwas angebracht ist, geben Sie bitte der zuständigen Person Bescheid.",
+    "failedTitle": "Diese Seite konnte nicht geladen werden",
+    "failedBody": "Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+  },
+  "asset": {
+    "unnamed": "Asset",
+    "serial": "Seriennummer {{serial}}",
+    "about": "So wird es verwendet",
+    "manual": "Anleitung und Handbuch"
+  },
+  "status": {
+    "in_service": "Einsatzbereit",
+    "fault_reported": "Ein Problem wurde gemeldet",
+    "under_repair": "Wird repariert",
+    "out_of_service": "Außer Betrieb",
+    "retired": "Nicht mehr in Gebrauch",
+    "lost": "Als verloren gemeldet",
+    "inspection_overdue": "Sicherheitsprüfung überfällig"
+  },
+  "statusMore": {
+    "in_service": "Es ist funktionsfähig und kann verwendet werden.",
+    "fault_reported": "Bitte nicht verwenden, bis es überprüft wurde.",
+    "under_repair": "Bitte nicht verwenden, bis es wieder einsatzbereit ist.",
+    "out_of_service": "Bitte nicht verwenden.",
+    "retired": "Dies wurde dauerhaft stillgelegt.",
+    "lost": "Wenn Sie es gefunden haben, geben Sie bitte unten Bescheid.",
+    "inspection_overdue": "Bitte halten Sie Rücksprache mit dem Personal, bevor Sie es verwenden."
+  },
+  "checks": {
+    "inspected": "Zuletzt geprüft am {{date}}",
+    "inspectedPass": "Zuletzt geprüft am {{date}}: bestanden",
+    "inspectedAdvisory": "Zuletzt geprüft am {{date}}: bestanden, mit Hinweisen",
+    "inspectedFail": "Zuletzt geprüft am {{date}}: nicht bestanden",
+    "inspectionNext": "Nächste Prüfung fällig am {{date}}",
+    "inspectionOverdue": "Prüfung war fällig am {{date}}",
+    "serviced": "Zuletzt gewartet am {{date}}",
+    "serviceNext": "Nächste Wartung fällig am {{date}}",
+    "serviceOverdue": "Wartung war fällig am {{date}}"
+  },
+  "report": {
+    "button": "Problem melden",
+    "title": "Problem melden",
+    "what": "Was ist das Problem?",
+    "placeholder": "Zum Beispiel: Die Bremse hält nicht oder es macht Schleifgeräusche",
+    "foundButton": "Ich habe es gefunden",
+    "foundTitle": "Vielen Dank, dass Sie es gefunden haben",
+    "foundWhat": "Wo befindet es sich jetzt?",
+    "foundPlaceholder": "Zum Beispiel: am Empfang von Station 4",
+    "name": "Ihr Name (optional)",
+    "contact": "Wie können wir Sie erreichen? (optional)",
+    "contactPlaceholder": "E-Mail oder Telefon",
+    "send": "Senden",
+    "sending": "Wird gesendet…",
+    "thanks": "Vielen Dank",
+    "passedOn": "Wir haben {{who}} informiert.",
+    "previewNotSent": "Dies ist eine Vorschau, es wurde nichts gesendet.",
+    "tooMany": "Es wurden gerade zu viele Meldungen gesendet. Bitte versuchen Sie es später erneut.",
+    "failed": "Das konnte nicht gesendet werden. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+  },
+  "owner": {
+    "belongsTo": "Dies gehört {{who}}",
+    "them": "dem Eigentümer",
+    "foundIt": "Wenn Sie es gefunden haben, geben Sie bitte Bescheid."
+  },
+  "staff": {
+    "open": "Personal: In Sidekick öffnen"
+  },
+  "loan": {
+    "out": "Ausgeliehen bis {{date}}",
+    "late": "Rückgabe war fällig am {{date}}",
+    "lateMore": "Bitte geben Sie es so schnell wie möglich zurück."
+  }
+}

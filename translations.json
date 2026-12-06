@@ -3,5 +3,6998 @@
   "languageNotes": {},
   "terms": [],
   "notes": {},
-  "state": {}
+  "state": {
+    "zh-Hans": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "e2d53a6d3a6a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "4d0b4688c787",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "3667cb105a26",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "4a731d16f764",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "f167c486fbf4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "288e61f0c7c0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "9568c979b3d6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "62a2ebfa69f7",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "343a02f525ac",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "713fd96fb210",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "54da5555b008",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "23152ee48e90",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "28d8562110c3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "0e9e6e87d040",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "13df2499d538",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "9420c500371e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "da2f41ca366a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "e5dd8fef4fa2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "1728ca7e68a1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "8cfe416c9d23",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "89fe32efffbd",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "82ea5a9e4c09",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "c5e25865517f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "38a4046ab7e4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "32de08a36634",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "f71882137761",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "20122c49b341",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "f3bb087c1ad4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "0f45e6beb21a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "8bdc3ab808a9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "5d066970dc97",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "2cc5fb348754",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "e759b3f8ad00",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "350cddfb1161",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "c6a22d61d5c1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "44d651e73001",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "53454ace9dc0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "53454ace9dc0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "0d2c4e110258",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "d48377ceda34",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "c309d91350ae",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "f514aa43a565",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "97219c55bde2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "d6b763979cd0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "e3601695b618",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "e41ceca3204c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "e12d6d7b927f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "1214d633a448",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "a822c08742d9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "3d43bc74a646",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "d11ea2dcd212",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "5af7b52ef9fb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "66283a8721f1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "61e5db9d5fbe",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "8c65d19ce309",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "3debb85345c3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "6028cd938578",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "e74ac4add04b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "d603d9ce1a6b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "8643764396fe",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "3b07e5810f35",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "zh-Hant": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "a7d12db24f8a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "4d0b4688c787",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "c75836dd9876",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "3abe02b9a310",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "7d3adb0d86ae",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "02207ed2c282",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "ffa1a6465f0a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "87598d424374",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "2273a7c43817",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "cf144d8594a2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "473502da1ba2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "23152ee48e90",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "fa285991acb0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "8ef38c770a83",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "8543689fc84d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "425195ecad06",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "ed772a8e1768",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "e5dd8fef4fa2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "c0d8bcb4c0cf",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "b145b6a3ea80",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "9f3c7fbef7ff",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "1e881dcf32b8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "0b7eece047aa",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "95c8e4d4b0e8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "adce95f87527",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "45213ee4977f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "b7831dd766a2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "c46411214ce3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "0297632ec7db",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "1a57bb37d75f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "1cea1f0e08b1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "a4d4c12b64a1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "e3999e6e0798",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "f0f7913d3544",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "3445454d8224",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "3d5b8ac285d2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "8f2ac49868ef",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "8f2ac49868ef",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "91efde59f4fc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "d8de2ff151dd",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "c309d91350ae",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "45781536da4f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "ee4003a6108d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "a1ac00e7a11e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "1ec058b5a1a9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "cf018be87056",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "353bc6fb7893",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "5633ece4af0e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "1898ed9758e3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "41a340c9c402",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "15ab23da279c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "aab306b7ffb0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "a34345a32a02",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "80973343d673",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "a63efffbe936",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "f40c84dfa330",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "c9e949d8d178",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "1b4457539c02",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "65087d86caf6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "caf2ed05330b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "c8c8a00a655e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "ja": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "3a1eeb39d7fe",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "269b0f92e460",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "7267ab51196c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "306e025127ff",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "715c3fae1002",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "f657236a1ea2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "4b9c8b8a6435",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "b89f6301af4e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "3121caf7ea21",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "e219ce4cebe2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "3875b72d4fa8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "c38ffdc43144",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "93f5813dd724",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "ff177d6b6579",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "ad01c10bf088",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "8ced29d1859a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "b71033a0c80a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "c71edd3f0f31",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "362f3ed16f2f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "498d3a0c0a66",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "d25cd1fc8d55",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "7817b7fb1120",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "9976a438474a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "966f5bda1aaa",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "2632bf9eaef2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "79adf6b54642",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "445091504be2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "f7ab0e805c59",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "1387b31c74fa",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "c731ce6bfa87",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "be2470b93e72",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "806be7fe7c29",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "19f069087b90",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "004a6870efee",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "f034e542f633",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "75efbc54cdaf",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "548117075b5f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "548117075b5f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "64aa66752c6d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "532a608c4ae5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "8640bc2cd0df",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "c03fb4876112",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "33ba1f441c8e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "c65d04641ce8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "25d30116e188",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "cf1363482227",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "4c95fbb0e4ca",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "58aa7961429e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "0c41d6798e17",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "24afcca10e22",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "9f7d357ed39a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "381c1adc6f72",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "e00c9b958171",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "6b8c6aa36c51",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "794da5f3990f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "ff3beb8e45b8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "8f6bbcd45cea",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "cef16e5421a0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "eae3a6ece1b0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "519e9fef324f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "778909ad12c7",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "ko": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "0c767cecf65e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "19b2d19bc141",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "ce520073b34a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "2b2504b6985e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "43291ef55f89",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "23d7b027945e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "9723e016a428",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "8c26536da4f7",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "c2ab4992abd6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "40ce1366f193",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "62c0d8c03a8e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "6772c593e817",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "c36432794d96",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "d4bbb3d8e240",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "13e41c60a3c0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "1adc9a8a9d71",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "089dde92600b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "3c14b8357be6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "bfb676021371",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "862d005a7629",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "1a5a1d1b8593",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "a108d3ad443f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "fa49c88d4c4c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "91b3532f9371",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "ed0796f7ab62",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "f91781a1c8c6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "e57df4ec845e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "444ff3f1a866",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "c02ddf6cae29",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "ea2badc211ef",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "b060abae3c54",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "68049efea909",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "b3a182198443",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "7b4d05994513",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "7620a3c98676",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "b5884bd2d016",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "03f7054a55ae",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "03f7054a55ae",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "fcea3f7b30f2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "f73043061e9a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "7c3d5d5c9e2f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "c3ba2dc47380",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "d04e3aa46283",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "ae3a6ddb44da",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "6833e8c6004e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "49c6fcdd7877",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "ca0ac130bac1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "f4cba30a775a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "68b31b7d25c5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "8311e7f7e1ed",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "1564a56633a1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "7f5bb4ed6c5f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "9fb718143a78",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "5165cd3de09e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "44c178c4f4dc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "7cbbc9d1e706",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "aa4f07653d3c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "52129e4961bf",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "c6ccd533a388",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "93e64e506e5a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "971e17f3c2a4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "fr": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "895d416be8cd",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "49ba3292420c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "c7ac0481e246",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "f7ea4583e7a8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "52b626a05f40",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "d00ef0614002",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "69e01a1b0676",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "928144754fc8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "f1376f9c8fe8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "0bd8930387f5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "46d48c95c18d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "ca36bd09085e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "3652890cff6f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "8e95cbc3bd03",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "12503f56b208",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "431512a68fa3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "a6578daeb24d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "ab7a20783a85",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "1ac675ad5406",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "9fdd0ca02994",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "969a7cf01a4f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "cf959cb8c78b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "91e15b55bb4e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "d3c8c2848449",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "b1db80fcc9b6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "d58ea2fe688e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "a07e031927c2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "e2d890437c3e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "baf57c41214e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "3c73c602e1dc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "73c014db5e32",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "f3ac35af511d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "1b722032929d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "008aacc28a45",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "853f9a437466",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "0537ddd2a630",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "13183c0f8059",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "13183c0f8059",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "768aab58eed4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "69f457815ad8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "bc1097b71ca9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "47d98276d9a8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "030f2d1637b3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "b9d7b6bde667",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "4fc4af9741de",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "5e41b1768936",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "6c340d7f74bc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "e9ce243b4a8a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "2de800695a80",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "4be772d1b0aa",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "a47da49c237c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "a790448666b5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "ac5277829bd4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "48ebd40e3eb5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "bb917d67618f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "1e8978351998",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "0a1add3262d9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "0640f21b172b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "4eaf671e5e75",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "2fbe2a2e23d2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "7d8ea71b2cc9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "de": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "3234b7ec67fd",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "07af7cb30fca",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "f1c8ef376853",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "0b6b5c8c87fc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "17312eaa66db",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "5160292d4b6b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "a8585289e841",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "774b3deca865",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "557c5e8cb8c8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "4426afd90a77",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "7eec9e8a7d2b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "48a0b23d4e69",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "20cf6701d9ca",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "55e0b410e229",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "47e6447a823c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "5cddffff01ce",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "a6dc15668f46",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "9066fda73487",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "0409c4093f94",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "09abdadce47b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "fce6ea9b847f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "3fa2672a3727",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "fecab7013721",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "e084fc27d037",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "a6d4117b0cf4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "8cac43ce6cfb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "e6b0fe917b4c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "57cec75205cc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "91c4fa284edb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "f912fe7ab948",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "98c4ee9885e2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "04d4be92ac1d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "0bc4a4f51613",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "e77bff18ba9b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "b1272d959d43",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "c340d30762c2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "256b32377ae3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "256b32377ae3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "8dc11e9ccf41",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "931fa2074655",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "6bf514f2dfad",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "d860c2396cf6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "4a8983399c8b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "f732bd7a41b1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "a250493516e2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "92a6bb3ef97e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "849f651bc06d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "452568f6b13e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "008d88d1d32d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "06d28618ac8a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "5fee496af858",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "9ca11131aea9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "84d2ed3027f2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "8d9f54e308d1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "b244ce66b2e4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "bbf4bb1d2f1a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "fc574f894dd4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "1af26d027f38",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "92f83807c479",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "7a6d5952127e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "cfa197c5bba9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "nl": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "e05ea9918232",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "c2fbda4ee9ef",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "32ee84b13ece",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "d81fe917965b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "7c23f0b8de61",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "38297ec06a97",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "be5d26201dc6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "2395666a7f92",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "9e244770043b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "4426afd90a77",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "2c1358506bbc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "c1b3ba55ec31",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "5da374772201",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "5afd36ff45fe",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "39cc5006c13a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "4f1af9cf70bc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "9c7bb45caac3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "cd3856400599",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "df5a46bfe120",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "b8e8f561f8d1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "b4b6545190e9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "a5ba5d331d2d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "80f1a5cc350e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "4ef6fad92191",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "17cb6d132062",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "b9218e96a0eb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "267213ba7fff",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "fe0cd9e59be9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "f8c94887afba",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "eaf15cf33ead",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "06d105e4e542",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "15c7f3c9b520",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "e6f43c78c451",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "847cbddf73c9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "8978fc635c40",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "c04a0513642e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "9192bf46d67f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "9192bf46d67f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "52866affdcc2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "c90c3f1e9a55",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "d23c697d3fc9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "e75ddf849fc1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "ea5fb18b5891",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "f49c4e3d75c6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "6fff638b9a5a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "b09093a65104",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "88ef09fd3ee7",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "18802582730b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "92110cdf8279",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "0aad36a1c862",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "7cfb20597af3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "f99ce1a4c5fa",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "7e84f951cc73",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "4106fa8739ca",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "d5d762b74beb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "169b1e5a3e57",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "34b025de5776",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "15b57b940a3e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "16300f8cc087",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "63b860cec72f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "d70952b12550",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "es": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "2e869e6bb0ab",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "c111e0ab9ddb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "8019ca7d0540",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "74555886e49a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "899af267b47e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "41eff0e661e3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "a5376dfc070b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "ef5d9849abc5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "cdb8f99b35b2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "10140fb91e52",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "7acbe004b61f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "1cc2efd1e40c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "89dda50485f6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "b090552028c0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "c87404fb10b9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "b485b1a21ce8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "e8c8defc88c2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "b62a3b653ddc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "bb342586d002",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "ab11ea8650a5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "a90b02baef63",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "5c1d81664817",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "b231cf166384",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "3aec0870469a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "2b0f3aa204f9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "dd5a3402f681",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "336a6f340836",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "fdbeac53e83c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "d651dabaf77d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "42e94483cd6f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "a8f0b6069ccb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "80e52774f216",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "8f571b9aa57f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "f4d4a6c07f7d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "66ffb4e10207",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "a8dc21a56c99",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "ccbe142d59b1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "6c3c24bd06ee",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "ed641fe621c6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "41f45d37686f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "12ec561dbcca",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "55236bdbb148",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "ae637e666588",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "ecd58167fc38",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "15e3a7a7d408",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "24d6e5e4fe5c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "4967be63c23d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "a91a95517c03",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "5e91dcdc5796",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "d8f750f488f5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "68809f8bd3c7",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "886da27a1119",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "55cca436e4ba",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "e39e229f2066",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "9e34d18a4f2b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "1fb4ac0197a0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "936695ffd5bd",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "d3d53028d3bb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "1606630a987c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "6a935b523849",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "3a43439eb804",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "pt": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "04fc2495c99d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "c111e0ab9ddb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "c4c0fb011709",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "6d342a6317df",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "8c45548270f3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "d7cf2caf2c79",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "5b41a1dbb914",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "611608001727",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "4fbdce597e25",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "8263fde6ccc4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "3d230c2991d8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "e79f25244701",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "e3559f58293a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "1ceadf1fbc82",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "b25d12638f82",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "2ee200cbb594",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "25abf230bcbb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "50cc8c0dac48",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "bb342586d002",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "a99443ce0045",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "9329ba48820c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "18c2f371ccdb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "06f3a20f0c23",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "c06b542f4b3b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "41608081abef",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "721dcd1bb0e8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "8ec2b5ebbce7",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "e3087f89b4eb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "1c9ed52c8d89",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "8f9c8014a2c3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "539480648229",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "add479107d2b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "347968f0350e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "16d51b834caf",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "0a46ea330a92",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "a84909886bd1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "48f2538a5f0e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "48f2538a5f0e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "d4330e9dfede",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "027a85afc221",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "a72961a18263",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "7321b974c078",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "222b0762c72d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "f0a5a79ad85a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "42b3ff3fcd6f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "d31e709830af",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "d3e06a20e21a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "a91a95517c03",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "8fce7e9719fc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "34cfc76f745e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "f3e659ad5380",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "5843124dee6a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "2a75b1bc71ed",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "b5989e4398b5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "b531d96abea5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "7515e2aefed4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "ad9063836c85",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "761e2b42873e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "1b4922118847",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "eac5f4c240bb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "8c82d8329323",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "it": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "f360775cb8af",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "6c3de5381be7",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "316f3d264d69",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "23728a6eb4a0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "27bef44d18d0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "9f478b5ca718",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "afa65be3b622",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "26f1937deeed",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "7385d8f65b0b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "99fbd6db88ee",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "05e7fc276d20",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "47f2abf4d91a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "8a49ff1d054a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "552f1e603f1a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "ed5fb4af2ee8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "6d1454b76675",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "3178e50d4289",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "22028ec57682",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "fd30b0505346",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "e957bddceb2a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "03b1d3065e08",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "316e230d43d1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "3f5f30dec2d0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "97b83ec56b10",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "626f187c7d64",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "6b2b6690989d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "13bc9a4a823d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "2e99cbdcb8e1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "b75701ac7fe6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "ec835af2f650",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "99ac0e33d452",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "e48bf51c0ed0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "177bf5d51be0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "abac0503cb42",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "7f80a5b025fb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "97e89f80bf8d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "a59d767ed1ab",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "a59d767ed1ab",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "e29f6256ceb8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "e917249833cf",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "54ab68e592d3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "0caca870704a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "08ff1002b962",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "66e97bca6b9e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "66c4e2e6c5b2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "a15145a10fd8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "e6f0d92bf83c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "cdb8338a3714",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "c05ed41bb71d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "b36d3dde00aa",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "e4e1d48f74d2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "2850367aca28",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "081577f361b8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "5e969d6f9655",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "fd2a9d86ed3d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "c3478594bc36",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "65428370550e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "7bd68afd54f8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "8024d9dced49",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "5e89d5245ca9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "eb3fd4915136",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "pl": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "99c65cfe9108",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "063426464cce",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "3ed7fdc30857",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "7dc616f585c5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "c979755c963b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "fe4d27605eb6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "23798b2fe2df",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "136c0d8fc6f3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "b3ee7db22c68",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "b2410de3fe34",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "46efb645a9c0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "cd1d79e96041",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "0fc15f138b37",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "6ce2954e4dba",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "ee4609fe6193",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "cde1ff7e0542",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "9b8131cbff13",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "db6e8e4ef9e6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "638672c2354c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "a7bc18b16931",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "fd7e03d543dd",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "7c482eda6165",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "9c7afdd8068e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "9854b3f8b6e4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "2d78fdbf9072",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "39d64c6c5806",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "236dbfef52ec",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "bd5c33b8fcfa",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "70cc862e5cbd",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "78b96540b72e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "cc84a87dc3c6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "7c67f605e309",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "4a3b99d45e79",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "ff1e6f64c9fb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "b2232e7b8a66",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "2a4be989d149",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "11608fdbaa52",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "11608fdbaa52",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "7234aed11af2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "d4574518ee1f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "1bb6b6d98fc9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "6715aa2fef17",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "c977de0f10ef",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "5a0df5aa7b9a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "be8fc665d3aa",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "42f7bd3188f8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "f5ceb1822849",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "fe53b1cb381b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "7d7cc9384811",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "e4cb73767b13",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "a06cdab80793",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "343b61fc8d3c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "ce6e754ccad1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "3b437f554831",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "bdfb61994648",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "b2046c6109b4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "fee3584107f2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "a8b9bf10474a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "9586231323a0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "fe3f3d1d94fd",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "04b90a182a71",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "sv": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "3659a1054e9b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "d10c9f71e504",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "2445e69fe938",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "d154d7fa0a26",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "76a1de4dba9a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "3ba354b60f09",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "c71f3ab3097b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "9361977add45",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "f711021d5787",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "a17c937d9044",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "2c1358506bbc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "4f42b8200c1d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "5ed5a09128e7",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "710c9b71438d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "266c74e5f1f0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "9f6c793fe54b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "48fb687e3979",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "ea2c8401fff2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "31f6f2460475",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "7493416305a0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "543d3b5d2063",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "2de87cd7ab90",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "f516eb7148fc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "32b50df29ded",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "97d229d3b159",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "84d1fe87c16e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "0a7a86d252ec",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "c7cfad662ff2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "21c5c883a4d9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "627e06501f2b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "00bc71a087c5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "148762f07d31",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "694809b8d3ea",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "b3e8bde12cac",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "763a1f07108a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "85f82ee80089",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "a287974b1bc1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "a287974b1bc1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "2cce6bcea510",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "c23b9a79b1f0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "be7c9f21b32a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "522377942804",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "ce246d6a3f8f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "34f878ffb56b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "db19b47c0569",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "c50c704ffd98",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "d652ae8e5f1a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "03b05ed4513b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "1ebd52ed3ac7",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "8b5954b636d3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "74bb472b7327",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "d55a8202ccb2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "8ab7ed10d214",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "fbb7d9c833a1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "ad802a25bd58",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "efa7ba7ff5cc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "a66ffb26cc77",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "568a26e88914",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "57e6c58ed73a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "9e5ec36ba52f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "067bac0dace6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "da": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "9b59bcd3f01e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "23925dcced90",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "7c37f337415a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "2a92cf6b7e40",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "b771a66d0a87",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "aa01c23be342",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "074221af7025",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "dd6cf2263c49",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "424f439edef1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "16a766caf92d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "2c1358506bbc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "e6b1b0916e70",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "e7c925771a2e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "86f30e4911a6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "3b718d82b0b7",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "9f6c793fe54b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "c4083f81253f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "9f1e7e7fb503",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "2c8403d29033",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "70fb5d434b61",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "c6ecf989f52b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "cb8e575440ec",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "9e95200299ec",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "b5ffb6d2a7fe",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "5cef0e94cdb1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "2b64213cf03d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "b959b248beb6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "c49708da8bb8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "cbd1162dda58",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "a71e94f228dc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "571b69c780cf",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "5eae4435a146",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "f15443b45361",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "f8fccda9dffe",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "74dfb9cf1f4d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "cd9556a4370d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "2d48ee4313a4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "2d48ee4313a4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "8b7d0fe727c6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "ff2057b9568e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "e599fa95a27c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "3c9b9c8d125e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "b84aaee91029",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "ab25ba2b2ab3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "aabdf490dc4f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "e52cb9064b0e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "316efebfde7b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "9bc2575c3930",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "a82da1b6e6ca",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "36d740ab5876",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "36af42537777",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "37f7ec547c2d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "7c2b82815582",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "31a06d751f25",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "a1a9e2e86dc6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "5fdd1062c421",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "81597d9cbb5b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "98a8c59f243e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "8b7fce195157",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "c5789d38cbfe",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "30aff2643f71",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "nb": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "0a31d7114545",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "d10c9f71e504",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "7363bac74688",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "9088bf6ff94c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "b446c8828583",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "eba172b56ddb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "c8ae6bbc775e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "a36326db2d76",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "c0fee4ee49df",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "cbe33c9d91ac",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "2c1358506bbc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "b3a0232726c5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "2edf5dc1ae7f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "bc016a37efbb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "f959989f5b5e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "084b29ed5d53",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "2e82fda98959",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "3e6d9d83ba8b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "6c1876355556",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "df911be7bf44",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "282d67759fa1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "7d526f3655aa",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "37dc5c78d8e9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "5851dd590ede",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "c4954cbc500b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "c2528965c891",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "34ae5daa62e0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "e4d25077845b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "1d0cf9c3c916",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "2a0e5c07ef22",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "d7d03f727304",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "790e896e0c71",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "6e84563e3071",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "c84800fa8ba9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "dfc5d92b9b9b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "dedee7c245ec",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "2d48ee4313a4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "2d48ee4313a4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "9036e719f76a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "644ac494d215",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "53b8ce5b14e6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "302546c13c62",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "b84c403dd6e7",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "f2041d82e8f1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "c786638dce8d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "757a85cd38b2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "a9aef142f44f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "9bc2575c3930",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "a82da1b6e6ca",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "f14755d80af2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "e79714302a2b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "478db727f9c2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "8f2d54bb6b19",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "ee4ee5c3b5c1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "a1a9e2e86dc6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "289f90529e62",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "c4e585a4d71b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "dd020a01d906",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "c593dadb5d0c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "bec413e03125",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "c354fe23edab",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "fi": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "493d199cb0ac",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "b51b23040a6b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "dd20195faf78",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "f66a5c156382",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "771427a190ef",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "e2264d6b8bd4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "e7684ee30b72",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "c93baf4163a1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "a3c3fff67d5d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "12792ccfca4b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "f492c681adc5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "aedf9df613db",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "9c631fbd6426",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "7513f259452d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "95704971719b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "57fb49420a80",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "f8e5f0d71035",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "7970b8555e70",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "431bce12aaa4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "ab0d29ce130b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "dfc534062214",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "30ad697c4e35",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "cdac5b132e58",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "5f4f87fc9d4c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "6945f981c960",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "82e92f060824",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "e7f68f78bd0f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "b529625f0638",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "1efe1dfebf04",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "b7d87ca88606",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "07b8dc83a5d5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "749b44cee5ee",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "e34944d190fe",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "91cafd142613",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "7e0034617868",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "cc265a3f84a0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "319c0d482c1f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "319c0d482c1f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "00ca88eb86d3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "fa251054421a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "0be4b92d406c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "5854c9a2081d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "b8a7e33d06e8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "f925f2087e5a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "840047dcc5fe",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "59d246266342",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "9577acf543ad",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "d8a15d0c7c3d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "ad776df6f592",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "5e7a02c0da04",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "e08e15fdac9f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "210d6a26202a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "3acff535c13b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "190f62265c7a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "86a82607ec2d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "21874a5fb081",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "67dc26b41e0c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "ca31058646ad",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "84e22618349f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "4f505451fa9a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "96f84855ad32",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "cs": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "adf1d80044e3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "9bd5ed7e6ef7",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "6ed60ffab01d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "d8ff9a591c9c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "e98bb4fcb39e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "214cbea0e83f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "02f71b35362a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "17ed662e00bc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "e90b67b2561b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "afb052a70ef5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "94c9dec6366f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "a24d1f6883fd",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "319a640ced92",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "46603174fa86",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "dfe6124e9732",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "c471d02acbb2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "731ddb804f10",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "d70af4d9f905",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "b4e2f4c917fe",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "d8e646c11a54",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "2e70584fe162",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "88aa52d204c5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "48f7e6c890da",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "9724e46557b6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "7615f6b58e48",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "8e524bf9a5f0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "5f7723936941",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "6acf0f6bb001",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "a67d843e6866",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "766e47a34781",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "2c9dc44e30e6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "17631286be11",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "a46295a51a99",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "6750d9d77a5d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "62c2fa9bfedf",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "36c131d9dbc4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "8b61e9b5e827",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "8b61e9b5e827",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "e626b1f59d0d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "2cc2eac6d978",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "7dbf568cef32",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "0f5d407bcdca",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "beae5cb0d7df",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "91279261b85e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "a25fc93008b2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "90cd6b6ad7c2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "dad25f585a6f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "835d10e46a44",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "a9b8f2dd28ea",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "0f2b90b2eb01",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "3d773ffe5646",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "ac15221ccb19",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "f4e493569a29",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "edfa234abf54",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "4f2d88864ff9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "12dfe4426d24",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "1259c74c2909",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "1692e17bd0a4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "a4ff2ba10aba",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "8c45c0d67d93",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "4d33d377f6e9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "el": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "10cb8edbb46f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "30ae5b1cd945",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "756005fc6eb5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "5b2c9c2baca5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "08991ad1d94a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "a3c56c41579e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "b8c6cfdd9cea",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "567459e679b2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "e101a1db154b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "836539782bec",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "7a4a8b69826b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "4c9d1f89215e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "a0c9c52f2502",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "05aa437f5f55",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "5d261b452441",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "12933f4f7e52",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "21b00416bd97",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "158399397d6b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "f64ae5e300d2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "47073da08e71",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "dcc2630dbd7b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "1690c7a59102",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "594fd5e5e227",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "f65083292b44",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "4f3f85185f1b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "54befe7d625d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "83c04d8efc4b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "126e92ff584d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "a73c646cd954",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "45dbb96eacea",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "144ec6feb10b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "fd4ef7758449",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "827cefd3a49b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "40f3e20ab374",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "e027a86b2ff8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "d0bf1ff58a2b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "2d9a32626a20",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "2d9a32626a20",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "c66dd9455a4a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "65bf9b9f6492",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "88090fc23443",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "4df3b0d9ac46",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "65612d6d2ad3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "c967829e68b4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "a63e6c4b11b5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "872a49cdf594",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "6b9f15f00303",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "1c4bce6264ce",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "1498b0e5045b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "6f773f99bb18",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "2d5fd5bb629b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "3272bdad73a2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "bc8838972585",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "dd316a9f2608",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "4dd12533301f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "55a74e4b45d0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "005034a748ed",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "3844b91f9898",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "e923cc4a3ba9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "e09f81ac52ad",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "147c54799a16",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "tr": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "555367ed616a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "85e2d0874200",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "753806bfb201",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "2af09c8e2876",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "877ec16df385",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "c4f297679422",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "101e8f6fb77e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "19cd4a26a084",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "6c64a1a629a6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "048b7c78fce2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "9eb97f693243",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "be4479895c4a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "32d187b31c47",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "bdc47aa852d3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "4e9ce8ca4e5a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "41815daef78b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "9c4b97da859a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "397fb657dfbb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "6e864618f748",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "cddda491a6e4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "540ab0dd43c8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "9661c1de4560",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "4bfe14106891",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "568c7291e6f7",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "7e2bd68fed40",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "bff46bf43d4c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "a9ef6f142709",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "6fac243d894d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "679c971ce263",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "bbe14849094e",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "0db3acb7e911",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "016a98cd3e37",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "63a550a83bfb",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "ce821dd08e77",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "e236f9af21d2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "7338938b205d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "5d230058beae",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "5d230058beae",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "c372d889183d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "1e92bd7a1ac6",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "d69f15c6b920",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "7f3492c2c8d9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "e42a39642364",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "d1a6bcda8001",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "5e870b42c3ea",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "9dc546563e66",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "448a42626291",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "6a23eb2b9de8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "562056b57e65",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "07080ace4137",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "a37c2b2bb013",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "343356276318",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "352c0d074ddd",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "530e344823ce",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "86462fa5924f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "57c8592046fe",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "b8203d900c81",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "6cef35655b3f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "ae6824eeaa51",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "34654afaff89",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "4d3f02cf47af",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    },
+    "ar": {
+      "common.retry": {
+        "from": "042c862e4467",
+        "text": "2e47b5f289f1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "common.cancel": {
+        "from": "77dfd2135f4d",
+        "text": "e776b0209b50",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.loading": {
+        "from": "8f26c6520d61",
+        "text": "e3e6c99360ad",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanTitle": {
+        "from": "3db5d0f1f2df",
+        "text": "2a4d67dba855",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.scanBody": {
+        "from": "3458f35bc38d",
+        "text": "60d0a257e355",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundTitle": {
+        "from": "010b74697d21",
+        "text": "d0b846aa3d41",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.notFoundBody": {
+        "from": "ecce0d4798f1",
+        "text": "95bd81d36dd2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedTitle": {
+        "from": "e2a25e6f6f44",
+        "text": "7ca1506afbfe",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "page.failedBody": {
+        "from": "dee259d93c58",
+        "text": "66e76a8e370f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.unnamed": {
+        "from": "4426afd90a77",
+        "text": "f3dbf65254e0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.serial": {
+        "from": "f3be147dd78f",
+        "text": "132f4c43b1f2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.about": {
+        "from": "e13e18f3a4a5",
+        "text": "7e18e63938d8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "asset.manual": {
+        "from": "775c95ebbd9d",
+        "text": "14c53180ff60",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.in_service": {
+        "from": "448773284abd",
+        "text": "90254f4bfaf3",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.fault_reported": {
+        "from": "2ea658f63ec0",
+        "text": "872ab4c88437",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.under_repair": {
+        "from": "f488aa9ef40e",
+        "text": "9f856a9dbddf",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.out_of_service": {
+        "from": "8af59fcdf92c",
+        "text": "e5b3676af347",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.retired": {
+        "from": "adca604f92e2",
+        "text": "088666523ff9",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.lost": {
+        "from": "f6bf53dde9fa",
+        "text": "3b783788c8a1",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "status.inspection_overdue": {
+        "from": "115d105cbdbd",
+        "text": "44c5eb8bf95f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.in_service": {
+        "from": "47dbb5f86788",
+        "text": "ef1bcf8c2092",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.fault_reported": {
+        "from": "9de3a7047888",
+        "text": "3ace5cea2f53",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.under_repair": {
+        "from": "593cc3d21460",
+        "text": "bfa6f48e1a43",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.out_of_service": {
+        "from": "504b8d0f57ef",
+        "text": "fd2407cbc937",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.retired": {
+        "from": "6fac8d16141a",
+        "text": "411db12f76dc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.lost": {
+        "from": "12cda38694d0",
+        "text": "53bd592df32b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "statusMore.inspection_overdue": {
+        "from": "3f7a3b511c97",
+        "text": "afc8e55955d5",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspected": {
+        "from": "7e62ba5ef9e9",
+        "text": "c4c86df96ad8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedPass": {
+        "from": "6b661f2ae22c",
+        "text": "cd90b1af8afc",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedAdvisory": {
+        "from": "e0763c68d351",
+        "text": "319520543898",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectedFail": {
+        "from": "215c6cbe0d22",
+        "text": "a49e25e362bd",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionNext": {
+        "from": "ea8353d59526",
+        "text": "ab6fab673a71",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.inspectionOverdue": {
+        "from": "b90c204d7afe",
+        "text": "cb6704310b00",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviced": {
+        "from": "237348bba68a",
+        "text": "2a056b753e82",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceNext": {
+        "from": "39dfe04f7cd8",
+        "text": "95fbc72781f0",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "checks.serviceOverdue": {
+        "from": "5fca3d357cee",
+        "text": "2b91e64fed57",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.button": {
+        "from": "24f3f52de52e",
+        "text": "d524847bb880",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.title": {
+        "from": "24f3f52de52e",
+        "text": "d524847bb880",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.what": {
+        "from": "48dabfbbabfd",
+        "text": "7fded99b6459",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.placeholder": {
+        "from": "5f22ced5c815",
+        "text": "a9a449c04dff",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundButton": {
+        "from": "c4a150afe112",
+        "text": "bf781cbd4209",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundTitle": {
+        "from": "730778a23f4c",
+        "text": "fa3a83c7808a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundWhat": {
+        "from": "e75831415277",
+        "text": "47e4edf6b51b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.foundPlaceholder": {
+        "from": "fb7d99327071",
+        "text": "9433f7437ec8",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.name": {
+        "from": "32861acdae2a",
+        "text": "014ab8f7d27a",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contact": {
+        "from": "f5d8092fdce7",
+        "text": "af80358df671",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.contactPlaceholder": {
+        "from": "5a698f5f3b7f",
+        "text": "004141230952",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.send": {
+        "from": "9bc2575c3930",
+        "text": "90cf87a4177f",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.sending": {
+        "from": "cf765512cc6d",
+        "text": "10e2a9b53c94",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.thanks": {
+        "from": "6b50e31a7e13",
+        "text": "1b1a10f02ee2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.passedOn": {
+        "from": "fa189dd56cf3",
+        "text": "fea4374247a4",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.previewNotSent": {
+        "from": "12d95209507b",
+        "text": "7b0d6e250f33",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.tooMany": {
+        "from": "a19e01704b58",
+        "text": "58ba487ac8b2",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "report.failed": {
+        "from": "b2a26ce17d6b",
+        "text": "1adfbc311733",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.belongsTo": {
+        "from": "7f55195037a4",
+        "text": "780a0587654d",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.them": {
+        "from": "fb1b79c88ff7",
+        "text": "34630bb150c7",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "owner.foundIt": {
+        "from": "552a6db95e29",
+        "text": "da9dd911d36c",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "staff.open": {
+        "from": "95883e8c7853",
+        "text": "040a3b235b60",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.out": {
+        "from": "bbff4fc05b06",
+        "text": "5541edca682b",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.late": {
+        "from": "2a3bd08df158",
+        "text": "6b4bc3f6d903",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      },
+      "loan.lateMore": {
+        "from": "fecf15ef679b",
+        "text": "ccfc69951774",
+        "by": "ai",
+        "at": "2026-12-06T21:41:41.655Z"
+      }
+    }
+  }
 }

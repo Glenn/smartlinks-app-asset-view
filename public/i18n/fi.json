@@ -1,0 +1,83 @@
+{
+  "common": {
+    "retry": "Yritä uudelleen",
+    "cancel": "Peruuta"
+  },
+  "page": {
+    "loading": "Ladataan",
+    "scanTitle": "Skannaa tunniste nähdäksesi sen tiedot",
+    "scanBody": "Tällä sivulla näytetään laitteen tiedot, kun se avataan sen tunnisteesta.",
+    "notFoundTitle": "Tätä ei löytynyt",
+    "notFoundBody": "Se on saatettu poistaa. Jos tunniste on jossakin kohteessa, ilmoita asiasta sen omistajalle.",
+    "failedTitle": "Sivua ei saatu ladattua",
+    "failedBody": "Tarkista yhteytesi ja yritä uudelleen."
+  },
+  "asset": {
+    "unnamed": "Laite",
+    "serial": "Sarjanumero {{serial}}",
+    "about": "Kuinka sitä käytetään",
+    "manual": "Ohjeet ja käyttöopas"
+  },
+  "status": {
+    "in_service": "Käyttövalmis",
+    "fault_reported": "Ongelmasta on ilmoitettu",
+    "under_repair": "Korjattavana",
+    "out_of_service": "Poissa käytöstä",
+    "retired": "Poistettu käytöstä",
+    "lost": "Ilmoitettu kadonneeksi",
+    "inspection_overdue": "Sen turvatarkastus on myöhässä"
+  },
+  "statusMore": {
+    "in_service": "Se toimii ja sitä voi käyttää.",
+    "fault_reported": "Älä käytä sitä ennen kuin se on tarkistettu.",
+    "under_repair": "Älä käytä sitä ennen kuin se on taas käytössä.",
+    "out_of_service": "Älä käytä sitä.",
+    "retired": "Tämä on poistettu käytöstä lopullisesti.",
+    "lost": "Jos olet löytänyt sen, ilmoita siitä alla.",
+    "inspection_overdue": "Kysy henkilökunnalta ennen kuin käytät sitä."
+  },
+  "checks": {
+    "inspected": "Viimeksi tarkastettu {{date}}",
+    "inspectedPass": "Viimeksi tarkastettu {{date}}: hyväksytty",
+    "inspectedAdvisory": "Viimeksi tarkastettu {{date}}: hyväksytty, huomautuksin",
+    "inspectedFail": "Viimeksi tarkastettu {{date}}: hylätty",
+    "inspectionNext": "Seuraava tarkastus {{date}}",
+    "inspectionOverdue": "Tarkastuksen eräpäivä oli {{date}}",
+    "serviced": "Viimeksi huollettu {{date}}",
+    "serviceNext": "Seuraava huolto {{date}}",
+    "serviceOverdue": "Huollon eräpäivä oli {{date}}"
+  },
+  "report": {
+    "button": "Ilmoita ongelmasta",
+    "title": "Ilmoita ongelmasta",
+    "what": "Mikä on vialla?",
+    "placeholder": "Esimerkiksi: jarru ei pidä tai laitteesta kuuluu hankaavaa ääntä",
+    "foundButton": "Olen löytänyt tämän",
+    "foundTitle": "Kiitos, että löysit sen",
+    "foundWhat": "Missä se on nyt?",
+    "foundPlaceholder": "Esimerkiksi: Osaston 4 vastaanotossa",
+    "name": "Nimesi (valinnainen)",
+    "contact": "Miten saamme sinuun yhteyden? (valinnainen)",
+    "contactPlaceholder": "Sähköposti tai puhelinnumero",
+    "send": "Lähetä",
+    "sending": "Lähetetään…",
+    "thanks": "Kiitos",
+    "passedOn": "Olemme ilmoittaneet asiasta taholle {{who}}.",
+    "previewNotSent": "Tämä on esikatselu, joten mitään ei lähetetty.",
+    "tooMany": "Liian monta ilmoitusta on lähetetty juuri nyt. Yritä uudelleen myöhemmin.",
+    "failed": "Lähetys epäonnistui. Tarkista yhteytesi ja yritä uudelleen."
+  },
+  "owner": {
+    "belongsTo": "Tämä kuuluu: {{who}}",
+    "them": "omistaja",
+    "foundIt": "Jos olet löytänyt sen, ilmoita siitä omistajalle."
+  },
+  "staff": {
+    "open": "Henkilökunta: avaa Sidekickissä"
+  },
+  "loan": {
+    "out": "Lainassa {{date}} asti",
+    "late": "Tämä piti palauttaa {{date}}",
+    "lateMore": "Palauta se mahdollisimman pian."
+  }
+}

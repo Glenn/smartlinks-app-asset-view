@@ -3,14 +3,14 @@
   "meta": {
     "name": "Asset page",
     "description": "What someone sees when they scan the tag on an asset (a wheelchair, a bed, a machine, a laptop): what it is, whether it can be used, how to use it and its manual, \"Report a problem\" (or \"I've found it\" on something reported lost), who it belongs to, and a link for staff to Sidekick. The assets themselves are kept in Core Assets; this app only shows them. Settings for every type, and per type.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "platformRevision": "R5",
     "moduleFormat": "dual",
     "sharedDependencies": "v7",
     "cssBaseline": "v1",
     "respectsHostTheme": true,
     "themeTokens": "v1",
-    "appId": "smartlinks-app-asset-view",
+    "appId": "asset-view",
     "globals": {
       "registry": "__SMARTLINKS__",
       "containers": "SmartLinksContainers__smartlinksAppAssetView"

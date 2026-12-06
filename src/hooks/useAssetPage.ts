@@ -36,7 +36,7 @@ export interface AssetPage {
   businessName?: string;
 }
 
-const KEY = 'smartlinks-app-asset-view';
+const KEY = 'asset-view';
 
 export function useAssetPage(collectionId: string | undefined, productId: string | undefined, proofId: string | undefined, appId: string): AssetPage {
   const on = !!collectionId && !!productId;

@@ -1,0 +1,83 @@
+{
+  "common": {
+    "retry": "Réessayer",
+    "cancel": "Annuler"
+  },
+  "page": {
+    "loading": "Chargement",
+    "scanTitle": "Scannez une étiquette pour voir à quoi elle est associée",
+    "scanBody": "Cette page affiche un équipement lorsqu'elle est ouverte depuis son étiquette.",
+    "notFoundTitle": "Impossible de trouver cet élément",
+    "notFoundBody": "Il a peut-être été supprimé. Si l'étiquette est sur un objet, prévenez son propriétaire.",
+    "failedTitle": "Impossible de charger cette page",
+    "failedBody": "Vérifiez votre connexion, puis réessayez."
+  },
+  "asset": {
+    "unnamed": "Équipement",
+    "serial": "Numéro de série {{serial}}",
+    "about": "Mode d'emploi",
+    "manual": "Instructions et manuel"
+  },
+  "status": {
+    "in_service": "Prêt à l'emploi",
+    "fault_reported": "Un problème a été signalé",
+    "under_repair": "En cours de réparation",
+    "out_of_service": "Hors service",
+    "retired": "Retiré du service",
+    "lost": "Signalé comme perdu",
+    "inspection_overdue": "Son contrôle de sécurité est en retard"
+  },
+  "statusMore": {
+    "in_service": "Il fonctionne et peut être utilisé.",
+    "fault_reported": "Veuillez ne pas l'utiliser tant qu'il n'a pas été vérifié.",
+    "under_repair": "Veuillez ne pas l'utiliser tant qu'il n'est pas remis en service.",
+    "out_of_service": "Veuillez ne pas l'utiliser.",
+    "retired": "Il a été définitivement retiré du service.",
+    "lost": "Si vous l'avez trouvé, veuillez les en informer ci-dessous.",
+    "inspection_overdue": "Veuillez vérifier auprès du personnel avant de l'utiliser."
+  },
+  "checks": {
+    "inspected": "Dernière inspection le {{date}}",
+    "inspectedPass": "Dernière inspection le {{date}} : réussie",
+    "inspectedAdvisory": "Dernière inspection le {{date}} : réussie, avec réserve",
+    "inspectedFail": "Dernière inspection le {{date}} : échouée",
+    "inspectionNext": "Prochaine inspection le {{date}}",
+    "inspectionOverdue": "L'inspection était due le {{date}}",
+    "serviced": "Dernier entretien le {{date}}",
+    "serviceNext": "Prochain entretien le {{date}}",
+    "serviceOverdue": "L'entretien était dû le {{date}}"
+  },
+  "report": {
+    "button": "Signaler un problème",
+    "title": "Signaler un problème",
+    "what": "Quel est le problème ?",
+    "placeholder": "Par exemple : le frein ne tient pas, ou il fait un bruit de grincement",
+    "foundButton": "Je l'ai trouvé",
+    "foundTitle": "Merci de l'avoir trouvé",
+    "foundWhat": "Où se trouve-t-il actuellement ?",
+    "foundPlaceholder": "Par exemple : à la réception du service 4",
+    "name": "Votre nom (facultatif)",
+    "contact": "Comment pouvons-nous vous joindre ? (facultatif)",
+    "contactPlaceholder": "E-mail ou téléphone",
+    "send": "Envoyer",
+    "sending": "Envoi en cours…",
+    "thanks": "Merci",
+    "passedOn": "Nous en avons informé {{who}}.",
+    "previewNotSent": "Ceci est un aperçu, aucun message n'a été envoyé.",
+    "tooMany": "Trop de signalements ont été envoyés à l'instant. Veuillez réessayer plus tard.",
+    "failed": "L'envoi a échoué. Vérifiez votre connexion, puis réessayez."
+  },
+  "owner": {
+    "belongsTo": "Appartient à {{who}}",
+    "them": "le propriétaire",
+    "foundIt": "Si vous l'avez trouvé, merci de lui signaler."
+  },
+  "staff": {
+    "open": "Personnel : ouvrir dans Sidekick"
+  },
+  "loan": {
+    "out": "En prêt jusqu'au {{date}}",
+    "late": "Devait être retourné le {{date}}",
+    "lateMore": "Veuillez le retourner dès que possible."
+  }
+}

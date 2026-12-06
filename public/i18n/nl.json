@@ -1,0 +1,83 @@
+{
+  "common": {
+    "retry": "Opnieuw proberen",
+    "cancel": "Annuleren"
+  },
+  "page": {
+    "loading": "Laden",
+    "scanTitle": "Scan een tag om te zien waar deze op zit",
+    "scanBody": "Deze pagina toont een asset wanneer deze wordt geopend via de tag erop.",
+    "notFoundTitle": "We konden dit niet vinden",
+    "notFoundBody": "Het is mogelijk verwijderd. Als de tag ergens op zit, laat het dan aan de eigenaar weten.",
+    "failedTitle": "Deze pagina kon niet worden geladen",
+    "failedBody": "Controleer je verbinding en probeer het opnieuw."
+  },
+  "asset": {
+    "unnamed": "Asset",
+    "serial": "Serienummer {{serial}}",
+    "about": "Hoe te gebruiken",
+    "manual": "Instructies en handleiding"
+  },
+  "status": {
+    "in_service": "Klaar voor gebruik",
+    "fault_reported": "Er is een probleem gemeld",
+    "under_repair": "Wordt gerepareerd",
+    "out_of_service": "Buiten gebruik",
+    "retired": "Niet meer in gebruik",
+    "lost": "Als vermist gemeld",
+    "inspection_overdue": "De veiligheidsinspectie is verlopen"
+  },
+  "statusMore": {
+    "in_service": "Het werkt en kan worden gebruikt.",
+    "fault_reported": "Gebruik het niet totdat het is gecontroleerd.",
+    "under_repair": "Gebruik het niet totdat het weer in gebruik is.",
+    "out_of_service": "Gebruik het niet.",
+    "retired": "Dit is definitief buiten gebruik gesteld.",
+    "lost": "Als je het hebt gevonden, laat het ze dan hieronder weten.",
+    "inspection_overdue": "Vraag het aan de medewerkers voordat je het gebruikt."
+  },
+  "checks": {
+    "inspected": "Laatst geïnspecteerd op {{date}}",
+    "inspectedPass": "Laatst geïnspecteerd op {{date}}: goedgekeurd",
+    "inspectedAdvisory": "Laatst geïnspecteerd op {{date}}: goedgekeurd, met advies",
+    "inspectedFail": "Laatst geïnspecteerd op {{date}}: afgekeurd",
+    "inspectionNext": "Volgende inspectie op {{date}}",
+    "inspectionOverdue": "Inspectie was gepland voor {{date}}",
+    "serviced": "Laatst onderhouden op {{date}}",
+    "serviceNext": "Volgend onderhoud op {{date}}",
+    "serviceOverdue": "Onderhoud was gepland voor {{date}}"
+  },
+  "report": {
+    "button": "Probleem melden",
+    "title": "Probleem melden",
+    "what": "Wat is er mis?",
+    "placeholder": "Bijvoorbeeld: de rem werkt niet of het maakt een schurend geluid",
+    "foundButton": "Ik heb het gevonden",
+    "foundTitle": "Bedankt dat je het hebt gevonden",
+    "foundWhat": "Waar is het nu?",
+    "foundPlaceholder": "Bijvoorbeeld: bij de receptie van Afdeling 4",
+    "name": "Je naam (optioneel)",
+    "contact": "Hoe kunnen we je bereiken? (optioneel)",
+    "contactPlaceholder": "E-mailadres of telefoonnummer",
+    "send": "Verzenden",
+    "sending": "Verzenden…",
+    "thanks": "Bedankt",
+    "passedOn": "We hebben het {{who}} laten weten.",
+    "previewNotSent": "Dit is een voorbeeld, dus er is niets verzonden.",
+    "tooMany": "Er zijn zojuist te veel meldingen verzonden. Probeer het later opnieuw.",
+    "failed": "Verzenden is mislukt. Controleer je verbinding en probeer het opnieuw."
+  },
+  "owner": {
+    "belongsTo": "Dit is van {{who}}",
+    "them": "de eigenaar",
+    "foundIt": "Als je het hebt gevonden, laat het hen dan weten."
+  },
+  "staff": {
+    "open": "Medewerkers: openen in Sidekick"
+  },
+  "loan": {
+    "out": "Uitgeleend tot {{date}}",
+    "late": "Dit had terug moeten zijn op {{date}}",
+    "lateMore": "Breng het zo snel mogelijk terug."
+  }
+}
