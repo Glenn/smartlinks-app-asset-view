@@ -74,7 +74,6 @@ VITE_API_BASE=http://127.0.0.1:5320/api/v1 npx vite --port 8141
 - Core Assets has no picture on an asset type yet, so most pages have none until it does.
 - "Staff: open in Sidekick" opens the asset only once Sidekick is published with its `#/asset` address; until then
   it opens Sidekick's home.
-- Nothing tells the business at once when a report comes in: it shows in the asset's history and status in
-  Assets. A notification (email or inbox) is a next step.
+- A report emails the business (from the platform, 2026-12-07); who gets it is set in Core Assets → Settings →
+  Problem reports. There's no notice inside Studio yet.
 - Portal's guide isn't told what the page shows (the exhibit view does this with `SL.ai.content.provide`).
-- English only in the repo; the platform adds the other languages when it publishes.
